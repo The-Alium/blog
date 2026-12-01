@@ -21,11 +21,14 @@ article:
   likes:
     one: "{{ .Count }} нравится"
     other: "{{ .Count }} нравится"
-  part_of_series: "This article is part of a series."
-  part: "Part"
-  this_article: "This Article"
-  related_articles: "Related"
+  part_of_series: "Эта статья является частью серии."
+  part: "Часть"
+  this_article: "Эта статья"
+  related_articles: "Похожие"
   reply_by_email: "Ответить по электронной почте"
+  zen_mode_title:
+    enable: "Включить режим дзен"
+    disable: "Выключить режим дзен"
 
 a11y:
   title: "Настройки доступности"
@@ -72,6 +75,10 @@ sharing:
   pinterest: "Добавить в Pinterest"
   reddit: "Отправить в Reddit"
   twitter: "Твитнуть в Twitter"
+  bluesky: "Опубликовать в Bluesky"
+  whatsapp: "Поделиться через WhatsApp"
+  telegram: "Поделиться через Telegram"
+  mastodon: "Поделиться через Mastodon"
 
 shortcode:
   recent_articles: "Недавние"

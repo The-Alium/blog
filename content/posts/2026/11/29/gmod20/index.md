@@ -5,7 +5,7 @@ draft: false
 description: "Garry's Mod celebrates its twentieth anniversary"
 tags: ["News", "Global Matter"]
 authors:
-  - "argax us"
+  - "argaxus"
 ---
 
 November 29, 2026, marks the 20th anniversary of Garry's Mod's release on Steam as a standalone paid game. Having started in 2004 as a small free modification for Half-Life 2, created by developer Garry Newman, Garry's Mod eventually evolved into one of the most well-known sandbox games, having had a significant influence on the development of scene building, user-created modifications, and machinima.

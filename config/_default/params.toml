@@ -30,9 +30,9 @@ disableTextInHeader = false
 # backgroundImageWidth = 1200
 
 # used as default for background images
-defaultBackgroundImage = "img/poster_history.jpg"
+defaultBackgroundImage = "img/posters/history.jpg"
 # used as default for featured images in all articles
-defaultFeaturedImage = "/img/featured.jpg"
+defaultFeaturedImage = "img/featured.jpg"
 # used as default for social media sharing (Open Graph and Twitter)
 defaultSocialImage = "/android-chrome-512x512.png"
 hotlinkFeatureImage = false

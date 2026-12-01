@@ -12,20 +12,16 @@ jobs:
       group: ${{ github.workflow }}-${{ github.ref }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
         with:
           submodules: true
           fetch-depth: 0
 
       - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v2
+        uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: "latest"
-
-      - name: Duplicate officials page for all languages
-        run: |
-          cp content/officials/_index.md content/officials/_index.ru.md
-          cp content/officials/_index.md content/officials/_index.uk.md
+          hugo-version: "0.170.0"
+          extended: true
 
       - name: Build
         run: hugo --minify
@@ -34,9 +30,10 @@ jobs:
         run: echo "alium.p1ka.eu" > public/CNAME
 
       - name: Deploy
-        uses: peaceiris/actions-gh-pages@v3
+        uses: peaceiris/actions-gh-pages@v4
         if: ${{ github.ref == 'refs/heads/main' }}
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: gh-pages
           publish_dir: ./public
+
