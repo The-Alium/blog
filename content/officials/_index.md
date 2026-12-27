@@ -9,20 +9,13 @@ description: "The Alium is a Garry's Mod and other Source games community based 
 
 | Name                           | Position             | Working on                     | Unit                 | Work Period          |
 | ------------------------------ | -------------------- | ------------------------------ | -------------------- | -------------------- |
-| denomito                       | Officer              | Frontfire                      | Renaissance          | Until 31/12/2026     |
+| denomito                       | Officer              | Frontfire                      | Renaissance          | Until 31/12/2027     |
 | argax us                       | Artist               | Creating various media content | Renaissance          | —                    |
-| FosFor                         | Developer            | Publicist                      | Renaissance          | Until 31/12/2026     |
+| FosFor                         | Developer            | Publicist                      | Renaissance          | Until 28/02/2027     |
 | Winterskin                     | Organizer            | Organizing various events      | Renaissance          | —                    |
-| An mast                        | Organizer            | Organizing various events      | Renaissance          | Until 31/12/2026     |
-
-
-### Starry Steam Unit
-
-![Starry Steam unit](unit_starry_steam.png)
-
-| Name                           | Position             | Working on                     | Unit                 | Work Period          |
-| ------------------------------ | -------------------- | ------------------------------ | -------------------- | -------------------- |
-| Erick_Maksimets                | Officer              | -                              | Starry Steam         | Until 28/11/2026     |
+| An mast                        | Organizer            | Organizing various events      | Renaissance          | Until 28/02/2027     |
+| Ctool                          | Developer            | Mapping                        | Renaissance          | Until 28/02/2027     |
+| Cash Money                     | Organizer            | Organizing various events      | Renaissance          | Until 28/02/2027     |
 
 ### Pika Software External Unit
 
