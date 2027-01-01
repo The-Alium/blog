@@ -1,8 +1,14 @@
 {
   "name": "s8cli",
   "image": "img/authors/s8cli.jpg",
-  "bio": "Former Publicist",
+  "bio": {
+    "en": "Former community publicist",
+    "ru": "Бывший публицист сообщества",
+    "uk": "Колишній публіцист спільноти"
+  },
   "social": [
-    { "steam": "https://steamcommunity.com/profiles/76561198999494870" }
+    {
+      "steam": "https://steamcommunity.com/profiles/76561198999494870"
+    }
   ]
 }

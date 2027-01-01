@@ -1,0 +1,29 @@
+{{- /* Members from data/roster.json, translated. Pass a unit slug for one unit, or "" for everyone. */ -}}
+{{- $wanted := . -}}
+{{- $words := hugo.Data.roster.words -}}
+{{- $lang := site.Language.Lang -}}
+{{- $members := slice -}}
+{{- range $slug, $list := hugo.Data.roster.units -}}
+  {{- if or (not $wanted) (eq $slug $wanted) -}}
+    {{- $unit := site.GetPage (printf "/units/%s" $slug) -}}
+    {{- if not $unit }}{{ errorf "data/roster.json: no page for unit %q" $slug }}{{ end -}}
+    {{- range $list -}}
+      {{- $page := "" -}}
+      {{- with .person -}}
+        {{- $page = site.GetPage (printf "/authors/%s" .) -}}
+        {{- if not $page }}{{ errorf "data/roster.json: no profile for person %q" . }}{{ end -}}
+      {{- end -}}
+      {{- $name := .name -}}
+      {{- with $page }}{{ $name = .Title }}{{ end -}}
+      {{- $role := .role | default "" -}}
+      {{- $work := .work | default "" -}}
+      {{- /* A word from "words" is translated; anything else is shown as written. */ -}}
+      {{- with index $words $role }}{{ $role = index . $lang }}{{ end -}}
+      {{- with index $words $work }}{{ $work = index . $lang }}{{ end -}}
+      {{- $until := "" -}}
+      {{- with .until }}{{ $until = i18n "roster.until" (time.Format "02/01/2006" .) }}{{ end -}}
+      {{- $members = $members | append (dict "person" (.person | default "") "name" $name "page" $page "unit" $unit "role" $role "work" $work "until" $until) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $members -}}

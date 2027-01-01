@@ -1,10 +1,14 @@
 {
-    "name": "RoboKnife",
-    "image": "img/authors/roboknife.jpg",
-    "bio": ":D",
-    "social": [
-        { "github": "https://github.com/unknown-gd" },
-        { "youtube": "https://youtube.com/@unknown-developer" },
-        { "steam": "https://steamcommunity.com/id/unknown-gd" }
-    ]
+  "name": "RoboKnife",
+  "image": "img/authors/roboknife.jpg",
+  "bio": {
+    "en": "Gamemode reviewer in The Alium",
+    "ru": "Обозреватель игровых режимов в The Alium",
+    "uk": "Оглядач ігрових режимів у The Alium"
+  },
+  "social": [
+    {
+      "steam": "https://steamcommunity.com/id/roboknife"
+    }
+  ]
 }

@@ -1,11 +1,13 @@
 ---
 title: "Units"
-description: "A separate group of moderators that has a little autonomy, the same rights as the other units, and is headed by an Officer "
+description: "A unit is a group of moderators with its own officer. Units share the same rights and have a little autonomy."
 layoutBackgroundHeaderSpace: true
 slug: "units"
+groupByYear: false
+aliases:
+  - "/officials/"
 ---
 
+A unit is a group of moderators with its own officer. Units share the same rights and have a little autonomy. Each active unit's page lists its current members.
 
-> Units - is a separate group of moderators that has a little autonomy, the same rights as another Units, and is headed by an Officer. Check current units and it's status you can [here](/officials/).
-
----
+Renaissance and Pika Software are active. Starry Steam, Center, and Minerva are historical units.

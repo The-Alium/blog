@@ -1,0 +1,8 @@
+{{/* Source engine skin. Set colorScheme back to "alium" in params.toml to turn it off. */}}
+{{ if eq site.Params.colorScheme "source" }}
+  {{ with resources.Get "css/source.css" }}
+    {{ with . | minify | fingerprint "sha512" }}
+      <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+    {{ end }}
+  {{ end }}
+{{ end }}

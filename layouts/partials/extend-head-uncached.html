@@ -1,0 +1,30 @@
+{{/* GitHub Pages serves the English 404.html for every broken link. Switch to the page in the
+  language of the address, then put the original address back in the address bar. */}}
+{{ if eq .Kind "404" }}
+  {{ $pages := dict }}
+  {{ range site.Home.Translations }}
+    {{ $pages = merge $pages (dict .Language.Lang (printf "%s404.html" .RelPermalink)) }}
+  {{ end }}
+  <script>
+    (() => {
+      const pages = {{ $pages | jsonify | safeJS }};
+      const language = location.pathname.split("/")[1];
+      const wanted = pages[language];
+      document.title = {{ printf "%s · %s" (i18n "error.404_title") site.Title }};
+      try {
+        // A language picked in the menu wins, as on every other page.
+        const saved = localStorage.getItem({{ site.Params.languageRedirect.storageKey }});
+        const from = sessionStorage.getItem("lost-address");
+        sessionStorage.removeItem("lost-address");
+        if (from) {
+          history.replaceState(null, "", from);
+        } else if (wanted && wanted !== location.pathname && (!saved || saved.startsWith(language))) {
+          sessionStorage.setItem("lost-address", location.pathname + location.search + location.hash);
+          location.replace(wanted);
+        }
+      } catch {
+        // Storage is blocked: the English page is still fine.
+      }
+    })();
+  </script>
+{{ end }}

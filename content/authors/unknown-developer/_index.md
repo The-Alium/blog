@@ -1,5 +1,8 @@
 ---
 title: "Unknown Developer"
+description: "An external officer of Pika Software."
+aliases:
+  - "/authors/unknown-developer/"
 ---
 
 Hello everyone, Unknown Developer here, I'm a developer from the Alium Community.

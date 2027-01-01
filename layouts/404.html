@@ -1,12 +1,19 @@
 {{ define "main" }}
-<h1 class="mb-3 text-4xl font-extrabold">{{ i18n "error.404_title" | emojify }}</h1>
-<p class="mt-8 mb-12 text-neutral-400 dark:text-neutral-500">
-  {{ i18n "error.404_error" | emojify }}
-</p>
-
-<div class="prose dark:prose-invert">
-  <p>{{ i18n "error.404_description" | emojify | markdownify }}</p>
-</div>
-
-<img src="/images/memes/dementius.png" loading="lazy" decoding="async" class="mt-12"/>
+  {{/* A sunny field with a big purple 404 that visitors can drag and throw. */}}
+  <section class="lost">
+    <div class="lost-copy">
+      <h1>{{ i18n "error.404_title" }}</h1>
+      <p>{{ i18n "error.404_description" }}</p>
+      <a href="{{ site.Home.RelPermalink }}">{{ i18n "error.404_home" }}</a>
+    </div>
+    <div class="lost-ground" aria-hidden="true">
+      <div class="lost-shadow"></div>
+      <div class="lost-sign">
+        {{ range seq 0 11 }}<span style="--layer: {{ . }}">404</span>{{ end }}
+      </div>
+    </div>
+    <svg class="lost-beam" aria-hidden="true"><path /><path /></svg>
+  </section>
+  {{ $script := resources.Get "js/lost.js" | minify | fingerprint }}
+  <script defer src="{{ $script.RelPermalink }}"></script>
 {{ end }}

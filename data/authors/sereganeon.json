@@ -1,10 +1,14 @@
 {
   "name": "Sereganeon",
   "image": "img/authors/sereganeon.jpg",
-  "bio": "Сергей",
+  "bio": {
+    "en": "Mapper and translator; HLDM map ports",
+    "ru": "Маппер и переводчик; порты карт HLDM",
+    "uk": "Мапер і перекладач; порти карт HLDM"
+  },
   "social": [
-    { "github": "https://github.com/unknown-gd" },
-    { "youtube": "https://youtube.com/@unknown-developer" },
-    { "steam": "https://steamcommunity.com/id/unknown-gd" }
+    {
+      "steam": "https://steamcommunity.com/id/Sereganeon"
+    }
   ]
 }

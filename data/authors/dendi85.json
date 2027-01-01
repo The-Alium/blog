@@ -1,8 +1,14 @@
 {
   "name": "DenDi85",
   "image": "img/authors/dendi85.jpg",
-  "bio": "Starry Steam Publicist",
+  "bio": {
+    "en": "Starry Steam developer of HLDM and Zombie Plague",
+    "ru": "Разработчик HLDM и Zombie Plague в Старом Стиме",
+    "uk": "Розробник HLDM і Zombie Plague у Старому Стімі"
+  },
   "social": [
-    { "steam": "https://steamcommunity.com/profiles/76561198393560436/" }
+    {
+      "steam": "https://steamcommunity.com/profiles/76561198393560436/"
+    }
   ]
 }

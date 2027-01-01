@@ -1,10 +1,20 @@
 {
   "name": "Unknown Developer",
   "image": "img/authors/unknown-developer.png",
-  "bio": "Pika Software External Officer",
+  "bio": {
+    "en": "Pika Software officer building Meeting and its API",
+    "ru": "Офицер Pika Software, делает Meeting и его API",
+    "uk": "Офіцер Pika Software, робить Meeting і його API"
+  },
   "social": [
-    { "github": "https://github.com/unknown-gd" },
-    { "youtube": "https://youtube.com/@unknown-developer" },
-    { "steam": "https://steamcommunity.com/id/unknown-gd" }
+    {
+      "github": "https://github.com/unknown-gd"
+    },
+    {
+      "youtube": "https://youtube.com/@unknown-developer"
+    },
+    {
+      "steam": "https://steamcommunity.com/id/unknown-gd"
+    }
   ]
 }

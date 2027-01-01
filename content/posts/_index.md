@@ -1,10 +1,8 @@
 ---
 title: "Posts"
-description: "Here's a all posts starting from 2019, when we started using Steam's announcements."
+description: "Reports and announcements since 2019, when the Steam group started publishing them."
 layoutBackgroundHeaderSpace: true
 slug: "posts"
 ---
 
-Here's a all posts starting from 2019, when we started using Steam's announcements.
-
----
+Reports and announcements since 2019, when the Steam group started publishing them. Browse by [category]({{< relref "categories" >}}), [tag]({{< relref "tags" >}}), or [series]({{< relref "series" >}}).

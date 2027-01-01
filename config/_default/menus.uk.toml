@@ -6,12 +6,12 @@
 [[main]]
     name = "Підрозділи"
     pageRef = "units"
-    weight = 20
+    weight = 30
 
 [[main]]
     name = "Пости"
     pageRef = "posts"
-    weight = 30
+    weight = 20
 
 [[main]]
     parent = "Пости"
@@ -26,10 +26,15 @@
     weight = 20
 
 [[main]]
-    name = "Автори"
     parent = "Пости"
-    pageRef = "authors"
+    name = "Серії"
+    pageRef = "series"
     weight = 30
+
+[[main]]
+    name = "Люди"
+    pageRef = "authors"
+    weight = 40
 
 #[[subnavigation]]
 #  name = "An interesting topic"

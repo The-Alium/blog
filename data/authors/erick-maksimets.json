@@ -1,9 +1,17 @@
 {
   "name": "Erick_Maksimets",
   "image": "img/authors/erick-maksimets.jpg",
-  "bio": "Starry Steam Officer",
+  "bio": {
+    "en": "Former Starry Steam officer, analyst, and Ukrainian translator",
+    "ru": "Бывший офицер Старого Стима, аналитик и украинский переводчик",
+    "uk": "Колишній офіцер Старого Стіма, аналітик і український перекладач"
+  },
   "social": [
-    { "youtube": "https://www.youtube.com/@ErickMaksimets" },
-    { "steam": "https://steamcommunity.com/id/ErickMaksimets" }
+    {
+      "youtube": "https://www.youtube.com/@ErickMaksimets"
+    },
+    {
+      "steam": "https://steamcommunity.com/id/ErickMaksimets"
+    }
   ]
 }

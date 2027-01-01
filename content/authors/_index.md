@@ -1,10 +1,11 @@
 ---
-title: "Authors"
-description: "All the people who wrote posts for us."
+title: "People"
+description: "Current and former members of The Alium: officers, publicists, mappers, and developers."
 layoutBackgroundHeaderSpace: true
-slug: "authors"
+aliases:
+  - "/authors/"
 ---
 
-All the people who wrote posts for us.
+Current and former members of The Alium: officers, publicists, mappers, and developers.
 
 ---

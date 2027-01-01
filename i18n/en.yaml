@@ -40,15 +40,31 @@ a11y:
 
 author:
   byline_title: "Author"
+  posts:
+    one: "{{ .Count }} post"
+    other: "{{ .Count }} posts"
+  units: "Units"
+  post_list: "Posts"
+
+term:
+  no_articles: "There are no articles to list here yet."
+
+roster:
+  members: "Current members"
+  until: "Until {{ . }}"
+  name: "Name"
+  role: "Role"
+  work: "Working on"
+  period: "Period"
 
 code:
   copy: "Copy"
   copied: "Copied"
 
 error:
-  404_title: "Page Not Found :confused:"
-  404_error: "Error 404"
-  404_description: "It seems that the page you've requested does not exist."
+  404_title: "Page not found"
+  404_description: "This page has moved or never existed. The big 404 is yours to throw around."
+  404_home: "Back to the home page"
 
 footer:
   dark_appearance: "Switch to dark appearance"
@@ -86,3 +102,27 @@ shortcode:
 
 recent:
   show_more: "Show More"
+
+home:
+  posts: "Latest posts"
+  all_posts: "All posts"
+  discord: "Join Discord"
+  steam: "Steam group"
+  previous: "Previous image"
+  next: "Next image"
+  gallery: "Community artwork"
+  close: "Close image"
+
+art:
+  "2025_12": "The Alium group portrait, December 2025"
+  "units": "Alium units on a color wheel"
+  "desertbus": "A ride on the Desert Bus"
+  "guys": "Five friends posing together"
+  "demondrawed": "A group photo in the gallery"
+  "ss": "Playing cards featuring community members"
+  "argax_us_gaming": "A two-panel comic about gaming"
+  "bestpicture": "A gathering in the courtyard"
+  "slender": "A round of Slender"
+  "terrortown": "A round of Trouble in Terrorist Town"
+  "hl2dm": "A Half-Life 2: Deathmatch game"
+  "zombie_survival": "A game of Zombie Survival"

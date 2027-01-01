@@ -1,0 +1,61 @@
+{{ define "main" }}
+  {{ .Scratch.Set "scope" "single" }}
+  <article>
+    {{ if .Params.showHero | default (site.Params.article.showHero | default false) }}
+      {{ $heroStyle := .Params.heroStyle }}
+      {{ if not $heroStyle }}{{ $heroStyle = site.Params.article.heroStyle }}{{ end }}
+      {{ $heroStyle := print "hero/" $heroStyle ".html" }}
+      {{ if templates.Exists ( printf "partials/%s" $heroStyle ) }}
+        {{ partial $heroStyle . }}
+      {{ else }}
+        {{ partial "hero/basic.html" . }}
+      {{ end }}
+    {{ end }}
+
+    <header id="single_header" class="mt-5 max-w-full">
+      {{ if .Params.showBreadcrumbs | default (site.Params.article.showBreadcrumbs | default false) }}
+        {{ partial "breadcrumbs.html" . }}
+      {{ end }}
+      <h1 class="mt-0 text-4xl font-extrabold text-neutral-900 dark:text-neutral">
+        {{ .Title | emojify }}
+      </h1>
+      <div class="mt-1 mb-6 text-base text-neutral-500 dark:text-neutral-400 print:hidden">
+        {{ partial "article-meta/basic.html" (dict "context" . "scope" "single") }}
+      </div>
+      {{ template "SingleAuthor" . }}
+    </header>
+
+    <section class="flex flex-col max-w-full mt-0 prose dark:prose-invert">
+      <div class="min-w-0 min-h-0 max-w-fit">
+        <div class="article-content text-justify mb-12 max-w-fit">
+          {{ .Content }}
+        </div>
+      </div>
+    </section>
+
+    {{ partial "unit-roster.html" . }}
+  </article>
+{{ end }}
+
+{{ define "SingleAuthor" }}
+  {{ $authorsData := hugo.Data.authors }}
+  {{ $taxonomyLink := 0 }}
+
+  {{ if .Page.Params.authors }}
+    {{ range $author := .Page.Params.authors }}
+      {{ $authorData := index $authorsData $author }}
+      {{- if $authorData -}}
+        {{ $finalLink := "" }}
+        {{ with site.GetPage (printf "/authors/%s" $author) }}
+          {{ $finalLink = .RelPermalink }}
+          {{ $taxonomyLink = 1 }}
+        {{ end }}
+        {{ partial "author-extra.html" (dict "context" . "data" $authorData "link" $finalLink) }}
+      {{- end -}}
+    {{ end }}
+  {{ end }}
+
+  {{ if $taxonomyLink }}
+    <div class="mb-5"></div>
+  {{ end }}
+{{ end }}

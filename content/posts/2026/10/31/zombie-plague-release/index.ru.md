@@ -3,7 +3,8 @@ title: "Релиз нашей версии Zombie Plague"
 date: 2026-10-31
 draft: false
 description: "Выход новой версии Zombie Plague для Garry's Mod"
-tags: ["Новости", "Локальщина"]
+categories: ["Новости Сообщества"]
+tags: ["Zombie Plague", "Игровые режимы", "Проектная работа", "Видео", "Мастерская Steam"]
 authors:
   - "erick-maksimets"
 ---

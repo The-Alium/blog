@@ -1,8 +1,14 @@
 {
   "name": "Gunter",
   "image": "img/authors/gunter.png",
-  "bio": "Former POLYGON 53 Officer",
+  "bio": {
+    "en": "Former POLYGON 53 officer",
+    "ru": "Бывший офицер POLYGON 53",
+    "uk": "Колишній офіцер POLYGON 53"
+  },
   "social": [
-    { "steam": "https://steamcommunity.com/profiles/76561198311000048" }
+    {
+      "steam": "https://steamcommunity.com/profiles/76561198311000048"
+    }
   ]
 }

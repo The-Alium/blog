@@ -1,0 +1,32 @@
+<section class="portrait" aria-labelledby="community-title">
+  {{ with $.Resources.GetMatch site.Params.homepage.portrait }}
+    {{ $image := .Fit "1800x1100 webp q86" }}
+    <div class="portrait-art">
+      <a href="{{ $image.RelPermalink }}" data-viewer>
+        <img class="nozoom" src="{{ $image.RelPermalink }}" alt="{{ i18n (printf "art.%s" (path.BaseName .Name | lower)) }}"
+          width="{{ $image.Width }}" height="{{ $image.Height }}" fetchpriority="high">
+      </a>
+    </div>
+  {{ end }}
+  <div class="portrait-copy">
+    <h1 id="community-title">{{ site.Title }}</h1>
+    <p>{{ .Params.intro }}</p>
+    <div class="community-links">
+      {{ range slice "discord" "steam" }}
+        {{ range where site.Menus.footer "Pre" . }}
+          <a class="join-{{ .Pre }}" href="{{ .URL }}">
+            {{ partial "icon.html" .Pre }}
+            {{ i18n (printf "home.%s" .Pre) }}
+          </a>
+        {{ end }}
+      {{ end }}
+    </div>
+  </div>
+  {{/* Full-size viewer shared by this image and the screenshots shortcode. */}}
+  <dialog class="portrait-viewer" aria-label="{{ i18n "home.gallery" }}">
+    <button type="button" aria-label="{{ i18n "home.close" }}">{{ partial "icon.html" "tio-x" }}</button>
+    <img class="nozoom" alt="">
+  </dialog>
+  {{ $script := resources.Get "js/portrait.js" | minify | fingerprint }}
+  <script defer src="{{ $script.RelPermalink }}"></script>
+</section>

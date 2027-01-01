@@ -1,11 +1,23 @@
 {
   "name": "FosFor",
   "image": "img/authors/fosfor.png",
-  "bio": "Renaissance moderator",
+  "bio": {
+    "en": "Renaissance publicist for the community blog",
+    "ru": "Публицист Renaissance, ведёт блог сообщества",
+    "uk": "Публіцист Renaissance, веде блог спільноти"
+  },
   "social": [
-    { "youtube": "https://www.youtube.com/@fosfor4842" },
-    { "steam": "https://steamcommunity.com/id/Arslem/" },
-    { "github": "https://github.com/FosForNyak" },
-    { "discord": "https://discordapp.com/users/1142857092546449478" }
+    {
+      "youtube": "https://www.youtube.com/@fosfor4842"
+    },
+    {
+      "steam": "https://steamcommunity.com/id/Arslem/"
+    },
+    {
+      "github": "https://github.com/FosForNyak"
+    },
+    {
+      "discord": "https://discordapp.com/users/1142857092546449478"
+    }
   ]
 }

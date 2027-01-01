@@ -39,15 +39,33 @@ a11y:
 
 author:
   byline_title: "Автор"
+  posts:
+    one: "{{ .Count }} пост"
+    few: "{{ .Count }} поста"
+    many: "{{ .Count }} постов"
+    other: "{{ .Count }} поста"
+  units: "Подразделения"
+  post_list: "Посты"
+
+term:
+  no_articles: "Здесь пока нет статей."
+
+roster:
+  members: "Текущий состав"
+  until: "До {{ . }}"
+  name: "Ник"
+  role: "Роль"
+  work: "Работает над"
+  period: "Срок"
 
 code:
   copy: "Копировать"
   copied: "Скопировано"
 
 error:
-  404_title: "Страница не найдена :confused:"
-  404_error: "Ошибка 404"
-  404_description: "Похоже, запрошенная вами страница не существует."
+  404_title: "Страница не найдена"
+  404_description: "Эта страница переехала или её никогда не было. Зато большой надписью 404 можно покидаться."
+  404_home: "Вернуться на главную"
 
 footer:
   dark_appearance: "Переключить на темный вид"
@@ -59,8 +77,16 @@ list:
   no_articles: "Здесь пока нет статей."
 
 nav:
+  close_menu: "Закрыть меню"
+  footer_menu: "Меню в подвале"
+  main_menu: "Главное меню"
+  mobile_menu: "Мобильное меню"
+  toggle_submenu: "Открыть или закрыть подменю"
   scroll_to_top_title: "Пролистать наверх"
   skip_to_main: "Перейти к основному содержимому"
+
+admonition:
+  quote: "Цитата"
 
 search:
   open_button_title: "Поиск (/)"
@@ -85,3 +111,27 @@ shortcode:
 
 recent:
   show_more: "Показать еще"
+
+home:
+  posts: "Свежие посты"
+  all_posts: "Все посты"
+  discord: "Наш Discord"
+  steam: "Группа Steam"
+  previous: "Предыдущее изображение"
+  next: "Следующее изображение"
+  gallery: "Работы сообщества"
+  close: "Закрыть изображение"
+
+art:
+  "2025_12": "Групповой портрет Алиума, декабрь 2025 года"
+  "units": "Подразделения Алиума на цветовом круге"
+  "desertbus": "Поездка в Desert Bus"
+  "guys": "Пятеро друзей позируют вместе"
+  "demondrawed": "Групповое фото в галерее"
+  "ss": "Игральные карты с участниками сообщества"
+  "argax_us_gaming": "Комикс об играх в двух кадрах"
+  "bestpicture": "Встреча во дворе"
+  "slender": "Игра в Slender"
+  "terrortown": "Раунд Trouble in Terrorist Town"
+  "hl2dm": "Игра в Half-Life 2: Deathmatch"
+  "zombie_survival": "Игра в Zombie Survival"

@@ -1,10 +1,14 @@
 {
-    "name": "Denomito",
-    "image": "img/authors/denomito.jpg",
-    "bio": "Will someday finish FRONTFIRE",
-    "social": [
-        { "github": "https://github.com/unknown-gd" },
-        { "youtube": "https://youtube.com/@unknown-developer" },
-        { "steam": "https://steamcommunity.com/id/unknown-gd" }
-    ]
+  "name": "Denomito",
+  "image": "img/authors/denomito.jpg",
+  "bio": {
+    "en": "Renaissance officer working on Frontfire and ZP weapons",
+    "ru": "Офицер Renaissance, работает над Frontfire и оружием ZP",
+    "uk": "Офіцер Renaissance, працює над Frontfire і зброєю ZP"
+  },
+  "social": [
+    {
+      "steam": "https://steamcommunity.com/id/den0mito"
+    }
+  ]
 }

@@ -1,0 +1,33 @@
+{{- /* Card on the People page: "page" is a profile; roster members without one only have "name". */ -}}
+{{- $page := .page -}}
+<li>
+  {{ if $page }}
+    <a class="author-card" href="{{ $page.RelPermalink }}">{{ template "AuthorCardBody" . }}</a>
+  {{ else }}
+    <div class="author-card">{{ template "AuthorCardBody" . }}</div>
+  {{ end }}
+</li>
+
+{{- define "AuthorCardBody" -}}
+  {{- $page := .page -}}
+  {{- $portrait := "" -}}
+  {{- with $page }}{{ $portrait = partial "author-portrait.html" . }}{{ end -}}
+  <span class="author-card__banner" aria-hidden="true"></span>
+  {{- with $portrait -}}
+    <img class="author-card__avatar nozoom" src="{{ .RelPermalink }}" alt="" width="72" height="72" loading="lazy" decoding="async">
+  {{- else -}}
+    <span class="author-card__avatar author-card__avatar--fallback" aria-hidden="true">{{ substr (strings.TrimLeft "_" .name) 0 1 | upper }}</span>
+  {{- end -}}
+  <span class="author-card__body">
+    <span class="author-card__name">{{ .name }}</span>
+    {{- /* The roster wins over the written description, so a role is only edited in one place. */ -}}
+    {{- range .roles }}
+      <span class="author-card__bio">{{ .role }} · {{ .unit.Title }}</span>
+    {{- else }}
+      {{- with $page }}{{ with .Description | plainify | htmlUnescape | strings.TrimSpace }}<span class="author-card__bio">{{ . }}</span>{{ end }}{{ end -}}
+    {{- end }}
+    {{- with $page }}
+      {{- with len (where .Pages "Section" "posts") }}<span class="author-card__meta">{{ i18n "author.posts" . }}</span>{{ end -}}
+    {{- end }}
+  </span>
+{{- end -}}

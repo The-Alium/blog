@@ -24,6 +24,13 @@ googleAnalytics = "G-9NXRQJJDFT"
 [imaging]
     anchor = "Center"
 
+# People live in content/authors/, but are published under /people/.
+[permalinks.taxonomy]
+    authors = "/people/"
+
+[permalinks.term]
+    authors = "/people/:contentbasename/"
+
 [taxonomies]
     category = "categories"
     author = "authors"

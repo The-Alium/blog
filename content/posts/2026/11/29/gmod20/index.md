@@ -3,7 +3,8 @@ title: "Garry's Mod's 20th Anniversary"
 date: 2026-11-29
 draft: false
 description: "Garry's Mod celebrates its twentieth anniversary"
-tags: ["News", "Global Matter"]
+categories: ["GMod News"]
+tags: ["Anniversaries"]
 authors:
   - "argaxus"
 ---
@@ -33,5 +34,3 @@ Nowadays, its content is increasingly affected by the problem of low-quality sub
 This situation stands in stark contrast to the periods when Garry's Mod user-generated content was the result of extensive collaborative work, technical experimentation, and creative approaches.
 
 Nevertheless, over the course of twenty years, Garry's Mod has come a long way: from a small modification for Half-Life 2 to a standalone gaming platform with a massive community, its own culture, and a rich history.
-
-> [argax us retains authorship of this report](https://steamcommunity.com/profiles/76561199017192985)<br/>

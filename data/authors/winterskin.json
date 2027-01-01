@@ -1,10 +1,14 @@
 {
-    "name": "Winterskin",
-    "image": "img/authors/winterskin.jpg",
-    "bio": "Христос (Christ,Christopher,Иисус,Cheesus)",
-    "social": [
-        { "github": "https://github.com/unknown-gd" },
-        { "youtube": "https://youtube.com/@unknown-developer" },
-        { "steam": "https://steamcommunity.com/id/unknown-gd" }
-    ]
+  "name": "Winterskin",
+  "image": "img/authors/winterskin.jpg",
+  "bio": {
+    "en": "Renaissance organizer for events and translations",
+    "ru": "Организатор Renaissance по событиям и переводам",
+    "uk": "Організатор Renaissance з подій і перекладів"
+  },
+  "social": [
+    {
+      "steam": "https://steamcommunity.com/id/seregadonttouchthisIDplease"
+    }
+  ]
 }

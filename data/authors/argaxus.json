@@ -1,6 +1,14 @@
 {
-  "name": "Argax us",
+  "name": "argax us",
   "image": "img/authors/argaxus.jpg",
-  "bio": "Renaissance artist",
-  "social": []
+  "bio": {
+    "en": "Renaissance artist making media and map art",
+    "ru": "Художник Renaissance, создаёт медиа и арт карт",
+    "uk": "Художник Renaissance, створює медіа й арт карт"
+  },
+  "social": [
+    {
+      "steam": "https://steamcommunity.com/profiles/76561199017192985"
+    }
+  ]
 }

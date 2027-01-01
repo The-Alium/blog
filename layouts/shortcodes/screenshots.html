@@ -1,0 +1,32 @@
+{{/* Slideshow of homepage.screenshots from params.toml. Without JavaScript it is a swipeable strip. */}}
+{{ $slides := slice }}
+{{ range site.Params.homepage.screenshots }}
+  {{ with $.Page.Resources.GetMatch . }}
+    {{ $slides = $slides | append (dict "image" . "alt" (i18n (printf "art.%s" (path.BaseName .Name | lower)))) }}
+  {{ else }}
+    {{ errorf "screenshots: image not found: %s" . }}
+  {{ end }}
+{{ end }}
+<div class="screenshots not-prose" role="group" aria-label="{{ i18n "home.gallery" }}">
+  <div class="screenshots-stage">
+    <div class="screenshots-slides" tabindex="0" role="region" aria-label="{{ i18n "home.gallery" }}">
+      {{ range $slides }}
+        {{ $slide := .image.Fit "1280x720 webp q84" }}
+        <a href="{{ (.image.Fit "1800x1100 webp q86").RelPermalink }}" data-viewer>
+          <img class="nozoom" src="{{ $slide.RelPermalink }}" alt="{{ .alt }}"
+            width="{{ $slide.Width }}" height="{{ $slide.Height }}" loading="lazy" decoding="async">
+        </a>
+      {{ end }}
+    </div>
+    <button type="button" class="screenshots-step" data-step="-1" aria-label="{{ i18n "home.previous" }}" hidden>{{ partial "icon.html" "tio-chevron-left" }}</button>
+    <button type="button" class="screenshots-step" data-step="1" aria-label="{{ i18n "home.next" }}" hidden>{{ partial "icon.html" "tio-chevron-right" }}</button>
+  </div>
+  <div class="screenshots-thumbs" hidden>
+    {{ range $index, $item := $slides }}
+      {{ $thumb := .image.Fill "240x135 Center webp q78" }}
+      <button type="button" aria-label="{{ .alt }}" {{ if not $index }}aria-current="true"{{ end }}>
+        <img class="nozoom" src="{{ $thumb.RelPermalink }}" alt="" width="240" height="135" loading="lazy" decoding="async">
+      </button>
+    {{ end }}
+  </div>
+</div>

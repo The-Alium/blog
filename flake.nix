@@ -26,11 +26,7 @@
           ];
 
           shellHook = ''
-            # [ -d "$PWD/node_modules" ] || bun install
-            while true; do
-              hugo server -b http://localhost -p 8000 --disableFastRender
-              sleep 1
-            done
+            echo "Hugo is available. Start the site with: hugo server -D"
           '';
         };
       }

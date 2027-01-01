@@ -1,10 +1,14 @@
 {
-    "name": "Ctool",
-    "image": "img/authors/ctool.jpg",
-    "bio": "h",
-    "social": [
-        { "github": "https://github.com/unknown-gd" },
-        { "youtube": "https://youtube.com/@unknown-developer" },
-        { "steam": "https://steamcommunity.com/id/unknown-gd" }
-    ]
+  "name": "Ctool",
+  "image": "img/authors/ctool.jpg",
+  "bio": {
+    "en": "Level designer working in Hammer for Garry's Mod",
+    "ru": "Левел-дизайнер, работает в Hammer для Garry's Mod",
+    "uk": "Левел-дизайнер, працює в Hammer для Garry's Mod"
+  },
+  "social": [
+    {
+      "steam": "https://steamcommunity.com/id/_ctool"
+    }
+  ]
 }

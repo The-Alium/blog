@@ -1,14 +1,15 @@
 ---
 title: "Tags"
-description: "Each post has a tag that reflects whether it is *global matter* or *local matter*."
+description: "Tags describe the subject of a post: maps, gamemodes, units, workshop releases, and other recurring topics."
 layoutBackgroundHeaderSpace: true
 slug: "tags"
 ---
 
-Each post has a tag that reflects whether it is _global matter_ or _local matter_.
+Tags mark what a post is about. A report can carry several tags at once, such as Maps and Project Work.
 
-**Local Matters** - is a term for group announcements concerning changes within our local community, relevant primarily to group members. For example, [Staryy Steams October](/posts/2025-6-starry-steams-october/).
+Whether a post is community news or wider Garry's Mod news is a [category]({{< relref "categories" >}}), not a tag:
 
-**Global Matters** - is a term for reports, also published as announcements, but distinguished by their "global" nature. This specificity means they cover news potentially interesting to the wider Garry's Mod community, beyond just The Alium. Reports are mandatory when a topic affects the entire Garry's Mod community - such as game updates, server browser raids, or the passing of popular figures. For example, [November Update 2025](/posts/2025-7-ordinary-november-update-2025/).
+- **Community Corner** covers local announcements, such as [Starry Steam's October]({{< ref "posts/2025/10/13/starry-steams-october" >}}).
+- **GMod News** covers topics for the wider Garry's Mod community, such as [Ordinary November Update 2025]({{< ref "posts/2025/11/12/ordinary-november-update-2025" >}}).
 
----
+Use the cards below to browse posts by topic.

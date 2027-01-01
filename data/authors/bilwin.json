@@ -1,8 +1,14 @@
 {
   "name": "Bilwin",
   "image": "img/authors/bilwin.jpg",
-  "bio": "Ex-officer of Minerva",
+  "bio": {
+    "en": "Former Minerva unit officer",
+    "ru": "Бывший офицер подразделения Минерва",
+    "uk": "Колишній офіцер підрозділу Мінерва"
+  },
   "social": [
-    { "steam": "https://steamcommunity.com/id/bilwin/" }
+    {
+      "steam": "https://steamcommunity.com/id/bilwin/"
+    }
   ]
 }

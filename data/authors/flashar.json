@@ -1,9 +1,17 @@
 {
   "name": "Flashar",
   "image": "img/authors/flashar.jpg",
-  "bio": "Former member of the Alium",
+  "bio": {
+    "en": "Former Center unit officer",
+    "ru": "Бывший офицер подразделения Центр",
+    "uk": "Колишній офіцер підрозділу Центр"
+  },
   "social": [
-    { "youtube": "https://www.youtube.com/c/flasharchik" },
-    { "steam": "https://steamcommunity.com/id/flshrchk" }
+    {
+      "youtube": "https://www.youtube.com/c/flasharchik"
+    },
+    {
+      "steam": "https://steamcommunity.com/id/flshrchk"
+    }
   ]
 }

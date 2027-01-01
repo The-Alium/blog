@@ -1,0 +1,109 @@
+{
+  "units": {
+    "renaissance": [
+      {
+        "person": "denomito",
+        "role": "officer",
+        "work": "Frontfire",
+        "until": "2027-12-31"
+      },
+      {
+        "person": "argaxus",
+        "role": "artist",
+        "work": "media"
+      },
+      {
+        "person": "fosfor",
+        "role": "developer",
+        "work": "publicist",
+        "until": "2027-02-28"
+      },
+      {
+        "person": "winterskin",
+        "role": "organizer",
+        "work": "events"
+      },
+      {
+        "name": "An mast",
+        "role": "organizer",
+        "work": "events",
+        "until": "2027-02-28"
+      },
+      {
+        "person": "ctool",
+        "role": "developer",
+        "work": "mapping",
+        "until": "2027-02-28"
+      },
+      {
+        "name": "Cash Money",
+        "role": "organizer",
+        "work": "events",
+        "until": "2027-02-28"
+      }
+    ],
+    "pika-software": [
+      {
+        "person": "unknown-developer",
+        "role": "external-officer",
+        "work": "Meeting gamemode + API"
+      },
+      {
+        "name": "_aNgelOKK_",
+        "role": "developer",
+        "work": "Meeting gamemode + API"
+      },
+      {
+        "name": "Default_OS",
+        "role": "developer"
+      }
+    ]
+  },
+  "words": {
+    "officer": {
+      "en": "Officer",
+      "ru": "Офицер",
+      "uk": "Офіцер"
+    },
+    "external-officer": {
+      "en": "External Officer",
+      "ru": "Внешний Офицер",
+      "uk": "Зовнішній Офіцер"
+    },
+    "developer": {
+      "en": "Developer",
+      "ru": "Разработчик",
+      "uk": "Розробник"
+    },
+    "artist": {
+      "en": "Artist",
+      "ru": "Художник",
+      "uk": "Художник"
+    },
+    "organizer": {
+      "en": "Organizer",
+      "ru": "Организатор",
+      "uk": "Організатор"
+    },
+    "publicist": {
+      "en": "Publicist",
+      "ru": "Публицист",
+      "uk": "Публіцист"
+    },
+    "media": {
+      "en": "Creating various media content",
+      "ru": "Создание медиа контента",
+      "uk": "Створення медіа контенту"
+    },
+    "events": {
+      "en": "Organizing various events",
+      "ru": "Организация различных ивентов",
+      "uk": "Організація різних івентів"
+    },
+    "mapping": {
+      "en": "Mapping",
+      "ru": "Маппинг",
+      "uk": "Мапінг"
+    }
+  }
+}

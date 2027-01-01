@@ -1,0 +1,40 @@
+{{- /* Scoreboard of a unit's current members, from data/roster.json. */ -}}
+{{ $slug := path.Base .File.Dir }}
+{{ with partial "roster-members.html" $slug }}
+  <section class="roster">
+    <h2 id="roster-{{ $slug }}">
+      {{ with $.Resources.GetMatch "logo.png" }}<img class="nozoom" src="{{ .RelPermalink }}" alt="" width="32" height="32">{{ end }}
+      {{ i18n "roster.members" }}
+    </h2>
+    <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="roster-{{ $slug }}">
+      <table class="roster-table">
+        <thead>
+          <tr>
+            {{ range slice "name" "role" "work" "period" }}<th scope="col">{{ i18n (printf "roster.%s" .) }}</th>{{ end }}
+          </tr>
+        </thead>
+        <tbody>
+          {{ range . }}
+            <tr>
+              <th scope="row">
+                <span class="roster-name">
+                  {{ $portrait := "" }}
+                  {{ with .page }}{{ $portrait = partial "author-portrait.html" . }}{{ end }}
+                  {{ with $portrait }}
+                    <img class="nozoom" src="{{ .RelPermalink }}" alt="" width="32" height="32" loading="lazy" decoding="async">
+                  {{ else }}
+                    <span class="roster-blank" aria-hidden="true">{{ substr (strings.TrimLeft "_" .name) 0 1 | upper }}</span>
+                  {{ end }}
+                  {{ if .page }}<a href="{{ .page.RelPermalink }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}
+                </span>
+              </th>
+              {{ range slice (slice "role" .role) (slice "work" .work) (slice "period" .until) }}
+                <td data-label="{{ i18n (printf "roster.%s" (index . 0)) }}"{{ if not (index . 1) }} class="empty"{{ end }}>{{ index . 1 | default "—" }}</td>
+              {{ end }}
+            </tr>
+          {{ end }}
+        </tbody>
+      </table>
+    </div>
+  </section>
+{{ end }}

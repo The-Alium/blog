@@ -1,17 +1,17 @@
 [[main]]
-    name = "Main"
+    name = "Home"
     pageRef = "/"
     weight = 10
 
 [[main]]
     name = "Units"
     pageRef = "units"
-    weight = 20
+    weight = 30
 
 [[main]]
     name = "Posts"
     pageRef = "posts"
-    weight = 30
+    weight = 20
 
 [[main]]
     parent = "Posts"
@@ -27,9 +27,14 @@
 
 [[main]]
     parent = "Posts"
-    name = "Authors"
-    pageRef = "authors"
+    name = "Series"
+    pageRef = "series"
     weight = 30
+
+[[main]]
+    name = "People"
+    pageRef = "authors"
+    weight = 40
 
 #[[subnavigation]]
 #  name = "An interesting topic"

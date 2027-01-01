@@ -1,0 +1,15 @@
+{{- /* 192px square portrait for a profile page, or "" when there is none. */ -}}
+{{- $page := . -}}
+{{- $portrait := "" -}}
+{{- with index hugo.Data.authors $page.Data.Term -}}
+  {{- with .image }}{{ with resources.Get . }}{{ $portrait = . }}{{ end }}{{ end -}}
+{{- end -}}
+{{- if not $portrait -}}
+  {{- with $page.Resources.GetMatch "{*cover*,*avatar*,*feature*}" }}{{ $portrait = . }}{{ end -}}
+{{- end -}}
+{{- if $portrait -}}
+  {{- if ne $portrait.MediaType.SubType "svg" -}}
+    {{- with try ($portrait.Fill "192x192 Center") }}{{ with .Value }}{{ $portrait = . }}{{ end }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $portrait -}}

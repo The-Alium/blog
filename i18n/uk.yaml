@@ -47,15 +47,33 @@ a11y:
 
 author:
   byline_title: "Автор"
+  posts:
+    one: "{{ .Count }} допис"
+    few: "{{ .Count }} дописи"
+    many: "{{ .Count }} дописів"
+    other: "{{ .Count }} допису"
+  units: "Підрозділи"
+  post_list: "Дописи"
+
+term:
+  no_articles: "Дописів поки що немає"
+
+roster:
+  members: "Поточний склад"
+  until: "До {{ . }}"
+  name: "Псевдонім"
+  role: "Роль"
+  work: "Працює над"
+  period: "Строк"
 
 code:
   copy: "Копіювати"
   copied: "Скопійовано"
 
 error:
-  404_title: "Немає такої сторінки :confused:"
-  404_error: "Помилка 404"
-  404_description: "Здається, сторінки, яка вам потрібна, не існує."
+  404_title: "Сторінку не знайдено"
+  404_description: "Ця сторінка переїхала або її ніколи не було. Зате великим написом 404 можна покидатися."
+  404_home: "Повернутися на головну"
 
 footer:
   dark_appearance: "Увімкнути темний режим"
@@ -67,8 +85,16 @@ list:
   no_articles: "Дописів поки що немає"
 
 nav:
+  close_menu: "Закрити меню"
+  footer_menu: "Меню в підвалі"
+  main_menu: "Головне меню"
+  mobile_menu: "Мобільне меню"
+  toggle_submenu: "Відкрити або закрити підменю"
   scroll_to_top_title: "Повернутися на початок сторінки"
   skip_to_main: "До тексту"
+
+admonition:
+  quote: "Цитата"
 
 search:
   open_button_title: "Шукати (/)"
@@ -93,3 +119,27 @@ shortcode:
 
 recent:
   show_more: "Показати більше"
+
+home:
+  posts: "Останні пости"
+  all_posts: "Усі пости"
+  discord: "Наш Discord"
+  steam: "Група Steam"
+  previous: "Попереднє зображення"
+  next: "Наступне зображення"
+  gallery: "Роботи спільноти"
+  close: "Закрити зображення"
+
+art:
+  "2025_12": "Груповий портрет Аліуму, грудень 2025 року"
+  "units": "Підрозділи Аліуму на колірному колі"
+  "desertbus": "Поїздка в Desert Bus"
+  "guys": "П’ятеро друзів позують разом"
+  "demondrawed": "Групове фото в галереї"
+  "ss": "Гральні карти з учасниками спільноти"
+  "argax_us_gaming": "Комікс про ігри у двох кадрах"
+  "bestpicture": "Зустріч у дворі"
+  "slender": "Гра в Slender"
+  "terrortown": "Раунд Trouble in Terrorist Town"
+  "hl2dm": "Гра в Half-Life 2: Deathmatch"
+  "zombie_survival": "Гра в Zombie Survival"

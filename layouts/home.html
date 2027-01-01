@@ -1,0 +1,19 @@
+{{ define "main" }}
+  {{ partial "home/portrait.html" . }}
+
+  <section id="community" class="community prose dark:prose-invert">
+    {{ .Content }}
+  </section>
+
+  {{ if site.Params.homepage.showRecent }}
+    <section class="latest" aria-labelledby="latest-title">
+      <div class="latest-heading">
+        <h2 id="latest-title">{{ i18n "home.posts" }}</h2>
+        {{ with site.GetPage "/posts" }}
+          <a href="{{ .RelPermalink }}">{{ i18n "home.all_posts" }} {{ partial "icon.html" "tio-chevron-right" }}</a>
+        {{ end }}
+      </div>
+      {{ partial "recent-articles/cardview.html" . }}
+    </section>
+  {{ end }}
+{{ end }}
