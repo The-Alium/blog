@@ -1,0 +1,20 @@
+{
+  "name": "Default_OS",
+  "image": "img/authors/default_os.jpg",
+  "bio": {
+    "en": "Pika Software developer",
+    "ru": "Разработчик Pika Software",
+    "uk": "Розробник Pika Software"
+  },
+  "social": [
+    {
+      "steam": "https://steamcommunity.com/profiles/76561198163261508"
+    },
+    {
+      "youtube": "https://youtube.com/channel/UC_LAoi3gvegYWrDzax7LIvQ"
+    },
+    {
+      "github": "https://github.com/DeffOS"
+    }
+  ]
+}

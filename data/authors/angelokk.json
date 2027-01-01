@@ -1,0 +1,20 @@
+{
+  "name": "_aNgelOKK_",
+  "image": "img/authors/angelokk.jpg",
+  "bio": {
+    "en": "Pika Software developer",
+    "ru": "Разработчик Pika Software",
+    "uk": "Розробник Pika Software"
+  },
+  "social": [
+    {
+      "github": "https://github.com/AngoNex"
+    },
+    {
+      "youtube": "https://youtube.com/channel/UCfYg68ofVKESvSCC7NcH-gg"
+    },
+    {
+      "steam": "https://steamcommunity.com/profiles/76561198256780625"
+    }
+  ]
+}

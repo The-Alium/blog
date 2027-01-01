@@ -29,6 +29,12 @@
     {{ end }}
   </section>
 
+  {{ with index hugo.Data.authors .Data.Term }}
+    {{ if .social }}
+      <div class="profile-links">{{ partial "author-social.html" . }}</div>
+    {{ end }}
+  {{ end }}
+
   {{ range where (partial "roster-members.html" "") "person" .Data.Term }}
     <dl class="roster-facts">
       <div><dt>{{ i18n "roster.role" }}</dt><dd>{{ .role }} · <a href="{{ .unit.RelPermalink }}">{{ .unit.Title }}</a></dd></div>

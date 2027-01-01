@@ -49,13 +49,18 @@
         "work": "Meeting gamemode + API"
       },
       {
-        "name": "_aNgelOKK_",
+        "person": "angelokk",
         "role": "developer",
         "work": "Meeting gamemode + API"
       },
       {
-        "name": "Default_OS",
+        "person": "default_os",
         "role": "developer"
+      },
+      {
+        "person": "gunter",
+        "role": "developer",
+        "work": "Community API"
       }
     ]
   },
