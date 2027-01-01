@@ -1,5 +1,6 @@
-{{/* Copy of the theme's baseof.html with one change: "dark" is always set on <html>,
-  so a light choice saved by an earlier visit has no effect. */ -}}
+{{/* Copy of the theme's baseof.html with two changes. "dark" is always set on <html>,
+  so a light choice saved by an earlier visit has no effect. The theme's link preview tags are replaced by
+  partials/social-preview.html. */ -}}
 <!doctype html>
 <html
   lang="{{ with site.Params.isoCode | default (site.Language.Locale | default `en`) }}{{- . -}}{{ end }}"
@@ -7,7 +8,8 @@
   class="scroll-smooth dark"
   data-default-appearance="{{ site.Params.defaultAppearance | default `light` }}"
   data-auto-appearance="{{ site.Params.autoSwitchAppearance | default `true` }}">
-  {{- partial "head.html" . -}}
+  {{- $head := partial "head.html" . | replaceRE `<meta\s+(?:property="og:|name="(?:twitter:|theme-color"))[^>]*>` "" -}}
+  {{- replace $head "</head>" (printf "%s</head>" (partial "social-preview.html" .)) | safeHTML -}}
   {{- partialCached "init.html" . -}}
 
   {{ $bodyLayout := "flex flex-col h-screen m-auto leading-7 max-w-7xl px-6 sm:px-14 md:px-24 lg:px-32" }}
