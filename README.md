@@ -9,7 +9,7 @@ The site is a multilingual Hugo blog in English, Russian, and Ukrainian. English
 ## Content map
 
 - `content/posts/` — reports and announcements, stored as leaf bundles by date.
-- `content/authors/` — people, published under `/people/`. Author portraits and social links live in `data/authors/`.
+- `content/authors/` — people, published under `/people/`. Author portraits and social links live in `data/authors/`. A `cover.jpg` at least 1200px wide becomes the banner of the profile; without one, the banner is coloured from the portrait.
 - `content/units/` — community units.
 - `data/roster.json` — who is in which unit, for all languages at once. It fills the unit pages, the People cards, and profiles. Use `person` for someone with a profile, `name` for someone without. `role` and `work` take a key from `words` to be translated, or any text to be shown as is.
 - `content/categories/` — Community Corner vs GMod News.

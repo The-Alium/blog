@@ -1,141 +1,102 @@
+{{/* A person's page, laid out like a Steam profile: portrait and bio on top, posts beside role, units and teammates. */}}
 {{ define "main" }}
-  {{ .Scratch.Set "scope" "term" }}
-  {{ $showHero := .Params.showHero | default site.Params.term.showHero | default false }}
-  {{ if $showHero }}
-    {{ $heroStyle := print "hero/" site.Params.term.heroStyle ".html" }}
-    {{ if templates.Exists ( printf "partials/%s" $heroStyle ) }}
-      {{ partial $heroStyle . }}
+  {{ $person := .Data.Term }}
+  {{ $data := index hugo.Data.authors $person | default dict }}
+  {{ $portrait := partial "author-portrait.html" . }}
+  {{ $roles := where (partial "roster-members.html" "") "person" $person }}
+  {{ $posts := where .Pages "Section" "posts" }}
+  {{ $units := where .Pages "Section" "units" }}
+
+  <header class="profile-head">
+    {{/* A wide cover is shown as it is. Without one, the portrait is blurred into a colour wash. */}}
+    {{ $cover := .Resources.GetMatch "cover.*" }}
+    {{ if and $cover (ge $cover.Width 1200) }}
+      <img class="profile-backdrop nozoom" src="{{ ($cover.Fill "1600x600 webp q80").RelPermalink }}" alt="" width="1600" height="600">
     {{ else }}
-      {{ partial "hero/basic.html" . }}
+      {{ with $portrait }}<img class="profile-backdrop profile-backdrop--wash nozoom" src="{{ .RelPermalink }}" alt="" width="192" height="192">{{ end }}
     {{ end }}
-  {{- end -}}
-
-
-  <header class="mt-5">
-    {{ if .Params.showBreadcrumbs | default (site.Params.term.showBreadcrumbs | default false) }}
-      {{ partial "breadcrumbs.html" . }}
+    {{ with $portrait }}
+      <img class="profile-avatar{{ if $roles }} profile-avatar--current{{ end }} nozoom" src="{{ .RelPermalink }}" alt="" width="184" height="184">
+    {{ else }}
+      <span class="profile-avatar profile-avatar--letter{{ if $roles }} profile-avatar--current{{ end }}" aria-hidden="true">{{ substr (strings.TrimLeft "_" .Title) 0 1 | upper }}</span>
     {{ end }}
-    <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
-    <div class="mt-1 mb-2 text-base text-neutral-500 dark:text-neutral-400 print:hidden">
-      {{ partial "article-meta/term.html" (dict "context" . "scope" "single") }}
+    <div class="profile-intro">
+      <h1>{{ .Title }}</h1>
+      <div class="profile-bio">{{ with .Content }}{{ . }}{{ else }}<p>{{ .Description }}</p>{{ end }}</div>
+      {{ if $data.social }}
+        <div class="profile-links">{{ partial "author-social.html" (merge $data (dict "labels" true)) }}</div>
+      {{ end }}
     </div>
   </header>
 
-  <section class="flex flex-col max-w-full mt-0 mb-5 prose dark:prose-invert lg:flex-row">
-    {{ if .Content }}
-      <div class="min-w-0 min-h-0 max-w-prose">
-        {{ .Content }}
-      </div>
-    {{ end }}
-  </section>
-
-  {{ with index hugo.Data.authors .Data.Term }}
-    {{ if .social }}
-      <div class="profile-links">{{ partial "author-social.html" . }}</div>
-    {{ end }}
-  {{ end }}
-
-  {{ range where (partial "roster-members.html" "") "person" .Data.Term }}
-    <dl class="roster-facts">
-      <div><dt>{{ i18n "roster.role" }}</dt><dd>{{ .role }} · <a href="{{ .unit.RelPermalink }}">{{ .unit.Title }}</a></dd></div>
-      {{ with .work }}<div><dt>{{ i18n "roster.work" }}</dt><dd>{{ . }}</dd></div>{{ end }}
-      {{ with .until }}<div><dt>{{ i18n "roster.period" }}</dt><dd>{{ . }}</dd></div>{{ end }}
-    </dl>
-  {{ end }}
-
-  {{ $posts := where .Pages "Section" "posts" }}
-  {{ $units := where .Pages "Section" "units" }}
-  {{ if gt (len $units) 0 }}
-    <section class="mt-8">
-      <h2 class="mb-3 text-2xl font-bold text-neutral-700 dark:text-neutral-300">{{ i18n "author.units" }}</h2>
-      <section class="w-full grid gap-4 sm:grid-cols-2 md:grid-cols-3">
-        {{ range $units }}
-          {{ partial "article-link/card.html" . }}
-        {{ end }}
+  <div class="profile-body">
+    {{ with $posts }}
+      <section class="profile-posts">
+        <h2>{{ i18n "author.post_list" }}</h2>
+        <div class="profile-grid">
+          {{ range ($.Paginate .).Pages }}{{ partial "article-link/card.html" . }}{{ end }}
+        </div>
+        {{ partial "pagination.html" $ }}
       </section>
-    </section>
-  {{ end }}
-  {{ if gt (len $posts) 0 }}
-    {{ if gt (len $units) 0 }}
-      <h2 class="mt-10 mb-3 text-2xl font-bold text-neutral-700 dark:text-neutral-300">{{ i18n "author.post_list" }}</h2>
     {{ end }}
-    {{ $cardView := .Params.cardView | default (site.Params.term.cardView | default false) }}
-    {{ $cardViewScreenWidth := site.Params.term.cardViewScreenWidth | default false }}
-    {{ $groupByYear := .Params.groupByYear | default (site.Params.term.groupByYear | default false) }}
 
-    {{ if not $cardView }}
+    <aside class="profile-side">
+      {{ range $roles }}
+        <dl class="roster-facts">
+          <div><dt>{{ i18n "roster.role" }}</dt><dd>{{ .role }} · <a href="{{ .unit.RelPermalink }}">{{ .unit.Title }}</a></dd></div>
+          {{ with .work }}<div><dt>{{ i18n "roster.work" }}</dt><dd>{{ . }}</dd></div>{{ end }}
+          {{ with .until }}<div><dt>{{ i18n "roster.period" }}</dt><dd>{{ . }}</dd></div>{{ end }}
+        </dl>
+      {{ end }}
 
-      <section class="space-y-10 w-full">
-        {{ range (.Paginate ($posts.GroupByDate "2006")).PageGroups }}
-          {{ if $groupByYear }}
-            <h2 class="mt-12 text-2xl font-bold text-neutral-700 first:mt-8 dark:text-neutral-300">
-              {{ .Key }}
-            </h2>
-          {{ end }}
-          {{ range .Pages }}
-            {{ partial "article-link/simple.html" . }}
-          {{ end }}
-        {{ end }}
-      </section>
-    {{ else if and $cardView (not $cardViewScreenWidth) }}
-
-      {{ if $groupByYear }}
-
-        {{ range (.Paginate ($posts.GroupByDate "2006")).PageGroups }}
-          <h2 class="mt-12 mb-3 text-2xl font-bold text-neutral-700 first:mt-8 dark:text-neutral-300">
-            {{ .Key }}
-          </h2>
-          <section class="w-full grid gap-4 sm:grid-cols-2 md:grid-cols-3">
-            {{ range .Pages }}
-              {{ partial "article-link/card.html" . }}
+      {{ with $units }}
+        <section>
+          <h2>{{ i18n "author.units" }}</h2>
+          <ul class="profile-list">
+            {{ range . }}
+              <li>
+                <a class="author-card" href="{{ .RelPermalink }}">
+                  {{ with .Resources.GetMatch "{*cover*,*feature*}" }}
+                    <img class="author-card__avatar nozoom" src="{{ (.Fill "144x144").RelPermalink }}" alt="" width="72" height="72" loading="lazy">
+                  {{ else with .Resources.GetMatch "logo.*" }}
+                    <img class="author-card__avatar unit-logo nozoom" src="{{ .RelPermalink }}" alt="" width="72" height="72" loading="lazy">
+                  {{ end }}
+                  <span class="author-card__body">
+                    <span class="author-card__name">{{ .Title }}</span>
+                    <span class="author-card__bio">{{ .Description }}</span>
+                  </span>
+                </a>
+              </li>
             {{ end }}
-          </section>
-        {{ end }}
-
-      {{ else }}
-
-        <section class="w-full grid gap-4 sm:grid-cols-2 md:grid-cols-3">
-          {{ range (.Paginate ($posts.GroupByDate "2006")).PageGroups }}
-            {{ range .Pages }}
-              {{ partial "article-link/card.html" . }}
-            {{ end }}
-          {{ end }}
+          </ul>
         </section>
       {{ end }}
 
-    {{ else if and $cardView $cardViewScreenWidth }}
-
-      {{ if $groupByYear }}
-
-        {{ range (.Paginate ($posts.GroupByDate "2006")).PageGroups }}
-          <div class="relative w-screen max-w-[1600px] px-[30px] start-[calc(max(-50vw,-800px)+50%)]">
-            <h2 class="mt-12 mb-3 text-2xl font-bold text-neutral-700 first:mt-8 dark:text-neutral-300">
-              {{ .Key }}
-            </h2>
-            <section class="w-full grid gap-4 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5">
-              {{ range .Pages }}
-                {{ partial "article-link/card.html" . }}
-              {{ end }}
-            </section>
-          </div>
-        {{ end }}
-
-      {{ else }}
-
-        <div class="relative w-screen max-w-[1600px] px-[30px] start-[calc(max(-50vw,-800px)+50%)]">
-          <section class="w-full grid gap-4 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5">
-            {{ range (.Paginate ($posts.GroupByDate "2006")).PageGroups }}
-              {{ range .Pages }}
-                {{ partial "article-link/card.html" . }}
-              {{ end }}
-            {{ end }}
+      {{ range $roles }}
+        {{ $unit := .unit }}
+        {{ with where (partial "roster-members.html" (path.Base $unit.Path)) "person" "ne" $person }}
+          <section>
+            <h2>{{ i18n "author.teammates" $unit.Title }}</h2>
+            <ul class="profile-list">
+              {{ range . }}{{ partial "author-directory-card.html" (dict "page" .page "name" .name "roles" (slice .)) }}{{ end }}
+            </ul>
           </section>
-        </div>
+        {{ end }}
+      {{ else }}
+        {{/* Nobody from the roster to show, so lead on to the next three people. */}}
+        {{ $all := (site.GetPage "/authors").Pages.ByTitle }}
+        {{ $at := 0 }}
+        {{ range $i, $page := $all }}{{ if eq $page.RelPermalink $.RelPermalink }}{{ $at = $i }}{{ end }}{{ end }}
+        <section>
+          <h2>{{ i18n "author.more" }}</h2>
+          <ul class="profile-list">
+            {{ range first 3 (after (add $at 1) (append $all $all)) }}
+              {{ $roles := where (partial "roster-members.html" "") "person" .Data.Term }}
+              {{ partial "author-directory-card.html" (dict "page" . "name" .Title "roles" $roles) }}
+            {{ end }}
+          </ul>
+        </section>
       {{ end }}
-
-    {{ end }}
-
-  {{ end }}
-
-  {{ partial "pagination.html" . }}
+    </aside>
+  </div>
 {{ end }}

@@ -46,6 +46,8 @@ author:
     other: "{{ .Count }} поста"
   units: "Подразделения"
   post_list: "Посты"
+  teammates: "Также в {{ . }}"
+  more: "Другие люди"
 
 term:
   no_articles: "Здесь пока нет статей."

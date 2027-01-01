@@ -1,4 +1,5 @@
 {{/* Icon links from data/authors/<person>.json. Used under posts, on unit pages, and on profiles. */}}
+{{ $labels := .labels }}
 {{ range .social }}
   {{ range $name, $link := . }}
     {{ $isEmail := eq $name "email" }}
@@ -16,6 +17,9 @@
       <span class="inline-block align-text-bottom">
         {{ partial "icon.html" $name }}
       </span>
+      {{- if $labels }}
+        {{ index (dict "github" "GitHub" "youtube" "YouTube") $name | default ($name | title) }}
+      {{- end }}
     </a>
   {{ end }}
 {{ end }}

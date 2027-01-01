@@ -45,6 +45,8 @@ author:
     other: "{{ .Count }} posts"
   units: "Units"
   post_list: "Posts"
+  teammates: "Also in {{ . }}"
+  more: "Other people"
 
 term:
   no_articles: "There are no articles to list here yet."

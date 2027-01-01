@@ -54,6 +54,8 @@ author:
     other: "{{ .Count }} допису"
   units: "Підрозділи"
   post_list: "Дописи"
+  teammates: "Також у {{ . }}"
+  more: "Інші люди"
 
 term:
   no_articles: "Дописів поки що немає"
