@@ -53,7 +53,7 @@ body > header { background: var(--panel); border-bottom: 1px solid var(--shade);
 /* Home: the Source main menu over a background map */
 .portrait { align-items: flex-end; min-height: clamp(480px, 46vw, 700px); background: #15180f; }
 .portrait-art a { width: 100%; }
-.portrait-art img { object-position: center 78%; }
+.portrait-art img { object-position: center 30%; }
 .portrait-art::after {
   background: linear-gradient(to top, #11140ef2, #11140eb8 34%, transparent 72%);
 }

@@ -77,8 +77,9 @@ forgejoDefaultServer = "https://v11.next.forgejo.org"
     showScrollToTop = true
 
 [homepage]
-    portrait = "images/posters/2025_12.png" # main image at the top
+    portrait = "images/posters/group_winter.png" # main image at the top
     screenshots = [ # slideshow order
+        "images/posters/2025_12.png",
         "images/screenshots/demonDrawed.png",
         "images/screenshots/bestPicture.jpg",
         "images/posters/Guys.jpg",
