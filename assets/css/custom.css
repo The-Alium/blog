@@ -554,7 +554,8 @@ body > header {
 .post-facts,
 .post-facts > span,
 .post-byline,
-.post-byline a {
+.post-byline a,
+.post-views {
     display: flex;
     align-items: center;
     gap: 0.45rem;
@@ -564,18 +565,46 @@ body > header {
 .post-byline {
     flex-wrap: wrap;
     gap: 0.4rem 1.1rem;
+}
+.post-facts,
+.post-foot {
     font-size: 0.875rem;
     line-height: 1.5;
     color: var(--secondary);
     margin-top: 1rem;
 }
 
-.post-facts .icon {
+.post-facts .icon,
+.post-views .icon {
     font-size: 1.1rem;
 }
 
+/* Author on the left and views on the right, level across a row of cards. */
+.post-preview {
+    display: flex;
+    flex-direction: column;
+}
+.post-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.4rem 1rem;
+    margin-top: auto;
+    padding-top: 1rem;
+}
+.post-views {
+    flex: none;
+    margin-inline-start: auto;
+    min-height: 1.5rem;
+    font-variant-numeric: tabular-nums;
+}
+.post-views b {
+    font-weight: 690;
+    color: var(--text);
+}
+
 /* Hidden until the count arrives, or for good if it can't be loaded. */
-.post-views:has(> [id^="views_"]:empty) {
+.post-views:has(> .post-views-text:empty) {
     visibility: hidden;
 }
 

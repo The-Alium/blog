@@ -99,6 +99,7 @@ body > header { background: var(--panel); border-bottom: 1px solid var(--shade);
 .post-preview h2 { font-size: 1.25rem; letter-spacing: -.02em; }
 .post-preview:hover { outline: 2px solid var(--accent); outline-offset: -1px; }
 .post-byline img { border-radius: 0; }
+.post-foot { padding-top: .9rem; }
 
 /* Screenshots */
 .screenshots { padding: .5rem; background: var(--panel); border: 1px solid; border-color: var(--raised); }

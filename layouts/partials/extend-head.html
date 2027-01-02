@@ -6,3 +6,6 @@
     {{ end }}
   {{ end }}
 {{ end }}
+{{ with resources.Get "js/views.js" | minify | fingerprint }}
+  <script defer src="{{ .RelPermalink }}" data-single="{{ i18n "article.views" 1 }}" data-few="{{ i18n "article.views" 2 }}" data-many="{{ i18n "article.views" 5 }}"></script>
+{{ end }}

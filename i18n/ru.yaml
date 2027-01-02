@@ -15,9 +15,10 @@ article:
   word_count:
     one: "{{ .Count }} слово"
     other: "{{ .Count }} слов"
-  views_title: "Просмотры"
   views:
     one: "{{ .Count }} просмотр"
+    few: "{{ .Count }} просмотра"
+    many: "{{ .Count }} просмотров"
     other: "{{ .Count }} просмотров"
   likes:
     one: "{{ .Count }} нравится"
