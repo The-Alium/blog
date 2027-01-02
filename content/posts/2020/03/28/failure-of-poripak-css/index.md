@@ -7,6 +7,10 @@ tags: ["Project Work", "Maps", "Counter-Strike", "Moderation"]
 series: ["PORiPAK"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/03-post/"
+  - "/posts/2020-5-failure-of-poripak-css/"
+  - "/posts/failure-of-poripak-css/"
 ---
 
 Due to the lack of interest from the community in carrying out any basic group work, I am forced to announce the failure of the Project for the Extensive Restoration and Publication of Archived Counter-Strike: Source Maps and to begin searching for new players.

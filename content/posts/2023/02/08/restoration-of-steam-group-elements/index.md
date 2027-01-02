@@ -6,6 +6,8 @@ categories: ["Community Corner"]
 tags: ["Steam", "Valve", "Sanctions"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2023-3-restoration-of-steam-group-elements/"
 ---
 
 At the end of January and the beginning of February, some transformations were made in the Steam group that restored the functionality of previously broken features, thanks to the developers at Valve.

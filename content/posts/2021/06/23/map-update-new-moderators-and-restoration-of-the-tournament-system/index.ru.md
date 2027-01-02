@@ -6,6 +6,8 @@ categories: ["Новости Сообщества"]
 tags: ["Alium Nook", "Карты", "Модерация", "Турниры", "Лакурский суд"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2021-6-map-update-new-moderators-and-restoration-of-the-tournament-system/"
 ---
 
 Во-первых, на Alium Nook вышло обновление в котором обновили дату карты до сегодняшних дней, повесили портреты текущих модераторов, добавили отсылки на прошлых и обновили вентиляцию, переклеили обои.

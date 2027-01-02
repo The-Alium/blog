@@ -6,6 +6,9 @@ categories: ["Community Corner"]
 tags: ["Alium Course", "Maps", "Project Work"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2023-12-alium-course-as-another-community-map/"
+  - "/posts/alium-course-as-another-community-map/"
 ---
 
 Recently, a group of mappers from Alium completed their project work on creating a community map intended for testing the skills of candidates for active roles. Initially, the map was conceived as less absurd, but as the level of madness increased during development, it turned into a map filled with local humor that would deter any random players from attempting to complete it.

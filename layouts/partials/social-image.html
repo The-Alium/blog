@@ -1,0 +1,18 @@
+{{- /* The picture that represents a page: its own cover, a person's avatar, or the main image from the home page.
+  Returns a dict: "image", and "large" (false for avatars). */ -}}
+{{- $image := "" -}}
+{{- $large := true -}}
+{{- if and (eq .Type "authors") (eq .Kind "term") -}}
+  {{- with partial "author-portrait.html" . }}{{ $image = . }}{{ $large = false }}{{ end -}}
+{{- else if not (or .IsHome (eq .Kind "404")) -}}
+  {{- $images := .Resources.ByType "image" -}}
+  {{- range slice "*feature*" "*cover*" "*thumbnail*" -}}
+    {{- if not $image }}{{ with $images.GetMatch . }}{{ $image = .Fit "1200x1200 jpg q85" }}{{ end }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $image -}}
+  {{- with site.Home.Resources.GetMatch site.Params.homepage.portrait }}{{ $image = .Fill "1200x630 Center jpg q85" }}{{ end -}}
+{{- end -}}
+{{- $result := false -}}
+{{- with $image }}{{ $result = dict "image" . "large" $large }}{{ end -}}
+{{- return $result -}}

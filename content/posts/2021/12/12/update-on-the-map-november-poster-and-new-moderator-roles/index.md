@@ -6,6 +6,8 @@ categories: ["Community Corner"]
 tags: ["Alium Nook", "Maps", "Moderation", "Lakur Court"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2021-12-update-on-the-map-november-poster-and-new-moderator-roles/"
 ---
 
 An update has been made to Alium Nook aimed at updating positions within the community, with references left to PORiPAK, the Green Alium, and the activities of Sor_Ge, along with many minor changes and proper optimization.

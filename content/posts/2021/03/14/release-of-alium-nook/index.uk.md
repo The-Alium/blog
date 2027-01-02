@@ -6,6 +6,10 @@ categories: ["Новини Ком'юніті"]
 tags: ["Alium Nook", "Карти", "Проєктна робота"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2021-3-release-of-alium-nook/"
+  - "/posts/forth-post/"
+  - "/posts/release-of-alium-nook/"
 ---
 
 Останній приватний проєкт спільноти The Alium добіг кінця. Цього разу ви можете зануритися у карту, яка розроблялася протягом кількох місяців, щоб оцінити деталі, пов'язані з сучасною спільнотою Alium.

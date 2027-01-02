@@ -6,6 +6,8 @@ categories: ["GMod News"]
 tags: ["In Memoriam", "Facepunch"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2024-8-on-the-death-of-code_gs/"
 ---
 
 Developer code_gs tragically passed away in a car accident on April 15 in Denton, Texas. The community only became aware of this in June through a post in the news channel on the Garry's Mod Discord server.

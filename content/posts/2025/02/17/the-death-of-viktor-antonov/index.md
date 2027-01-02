@@ -6,6 +6,9 @@ categories: ["GMod News"]
 tags: ["In Memoriam", "Half-Life", "Counter-Strike"]
 authors:
   - "dendi85"
+aliases:
+  - "/posts/2025-2-the-death-of-viktor-antonov/"
+  - "/posts/the-death-of-viktor-antonov/"
 ---
 
 The artistic design of a game is crucial for creating its atmosphere and influences the player's perception. People who can shape it into a clear concept with distinct elements and have the ability to bring these concepts to life are extremely valuable to the gaming industry. Unfortunately, the loss of such a talented specialist, who could not only see the big picture but also realize it in the finest details, becomes an irreplaceable loss for a very large number of people.

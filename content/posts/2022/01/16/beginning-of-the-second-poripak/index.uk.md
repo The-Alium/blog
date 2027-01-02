@@ -7,6 +7,8 @@ tags: ["Проєктна робота", "Карти", "Counter-Strike", "Zombie 
 series: ["ПВРтаПАК"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2022-3-beginning-of-the-second-poripak/"
 ---
 
 Після кількох днів відбірного відпочинку ми повертаємося до локальної проєктної роботи — Плану Великої Реставрації та Публікації Архівних Карт Counter-Strike: Source.

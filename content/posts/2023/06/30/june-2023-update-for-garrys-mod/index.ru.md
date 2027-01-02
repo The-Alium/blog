@@ -7,6 +7,9 @@ tags: ["Source Engine"]
 series: ["Обновления Garry's Mod"]
 authors:
   - "chebrik"
+aliases:
+  - "/posts/2023-9-june-2023-update-for-garrys-mod/"
+  - "/posts/june-2023-update-for-garrys-mod/"
 ---
 
 Вчера вышло обновление для Garry's Mod в котором были добавлены новые функции для разработчиков, визуальные эффекты и исправления улучшающие игру.

@@ -6,6 +6,9 @@ categories: ["Новости Сообщества"]
 tags: ["Читерство", "Санкции", "Подразделения", "Trouble in Terrorist Town", "Видео"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2023-13-august-will-be-remembered-for-cheating-and-mikhail-belyaev/"
+  - "/posts/august-will-be-remembered-for-cheating-and-mikhail-belyaev/"
 ---
 
 В начале августа, третьего числа, было у нас запущено событие Trouble in Terrorist Town с установкой под долгую игру с организацией s4molet1k. Это событие могло быть таким же непримечательным, однако именно этому дню суждено было стать важным в истории Алиумского сообщества из-за бурных обсуждений и резонансности ситуации.

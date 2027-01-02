@@ -6,6 +6,8 @@ categories: ["Community Corner"]
 tags: ["Alium Nook", "Maps", "Moderation", "Tournaments", "Lakur Court"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2021-6-map-update-new-moderators-and-restoration-of-the-tournament-system/"
 ---
 
 First of all, an update has been released for Alium Nook, which includes an updated map date to the present day, portraits of current moderators, references to past moderators, and improvements to the ventilation system, along with new wallpaper.

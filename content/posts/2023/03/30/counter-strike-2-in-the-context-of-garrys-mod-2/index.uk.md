@@ -6,6 +6,9 @@ categories: ["Новини GMod"]
 tags: ["Counter-Strike", "Source Engine", "s&box", "Valve", "Facepunch"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2023-5-counter-strike-2-in-the-context-of-garrys-mod-2/"
+  - "/posts/counter-strike-2-in-the-context-of-garrys-mod-2/"
 ---
 
 Зовсім нещодавно Valve Software презентувала велике оновлення Counter-Strike: Global Offensive, назвавши його Counter-Strike 2. Це досить унікальна подія серед Source-ігор, адже вперше (і це не Dota 2) гру на Source повноцінно перенесли на Source 2.

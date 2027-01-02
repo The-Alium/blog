@@ -7,6 +7,8 @@ tags: ["Sanctions", "Cheating", "Game Servers"]
 series: ["Bans from Satellites"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2021-9-acceptance-of-bans-from-satellites/"
 ---
 
 Recently, it was decided to add a concept called "Acceptance of Bans from Satellites" to our current practices. This means that if a member of Alium or Grata has their own server, they can provide our organizers with a database of their violators, and those individuals will receive bans not only on your server but also within Alium.

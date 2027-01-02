@@ -6,6 +6,8 @@ categories: ["Community Corner"]
 tags: ["Divisions", "Discord", "Grata System"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2022-2-results-of-the-minerva-division/"
 ---
 
 The **Minerva** Division was formed under the leadership of Bilwin by the end of September 2021. For three full months until the end of the year, the division focused on the development of the Discord server, primarily limiting its activities to that platform. Notable achievements include:

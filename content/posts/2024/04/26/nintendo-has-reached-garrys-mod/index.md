@@ -6,6 +6,8 @@ categories: ["GMod News"]
 tags: ["Steam Workshop", "Garry Newman"]
 authors:
   - "s8cli"
+aliases:
+  - "/posts/2024-6-nintendo-has-reached-garrys-mod/"
 ---
 
 On April 24, an announcement appeared in the Garry’s Mod community center, with a subheading stating the removal of addons related to Nintendo games due to copyright violations. A large part of the gaming community was outraged by this news, flooding various social media platforms with posts about the perceived injustice from Nintendo.

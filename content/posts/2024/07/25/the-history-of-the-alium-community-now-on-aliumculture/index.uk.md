@@ -6,6 +6,9 @@ categories: ["Новини Ком'юніті"]
 tags: ["Відео", "Структура спільноти"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2024-10-the-history-of-the-alium-community-now-on-aliumculture/"
+  - "/posts/the-history-of-the-alium-community-now-on-aliumculture/"
 ---
 
 Привіт, сьогодні на каналі AliumCulture вийшов 50-хвилинний відеоролик з розповіддю про події в Аліумській спільноті з 2018 року до сьогоднішнього дня російською мовою. Якщо ви цікавитеся Аліумом або будь-якими нестандартними рухами в Garry's Mod, то для загального розвитку це непоганий варіант, на що витратити годину вашого життя.

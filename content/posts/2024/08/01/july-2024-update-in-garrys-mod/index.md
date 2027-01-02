@@ -7,6 +7,8 @@ tags: ["Game Servers"]
 series: ["Garry's Mod Updates"]
 authors:
   - "s8cli"
+aliases:
+  - "/posts/2024-11-july-2024-update-in-garrys-mod/"
 ---
 
 A week prior to release, a post appeared in the Garry’s Mod community asking both content creators and regular players to help test the upcoming update scheduled for July 31 at 14:00 GMT. The update has now officially launched on Steam, delivering a substantial list of additions and refinements.

@@ -6,6 +6,8 @@ categories: ["Новини Ком'юніті"]
 tags: ["Alium Nook", "Карти", "Модерація", "Лакурський суд"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2021-12-update-on-the-map-november-poster-and-new-moderator-roles/"
 ---
 
 Оновлення для Alium Nook спрямоване на актуалізацію посад у спільноті, з посиланнями на ПВРтаПАК, Зелений Alium та діяльність Sor_Ge, а також численними незначними змінами та належною оптимізацією.

@@ -7,6 +7,8 @@ tags: ["Project Work", "Gamemodes", "Localization", "Trouble in Terrorist Town"]
 series: ["PRiPIR"]
 authors:
   - "flashar"
+aliases:
+  - "/posts/2022-8-completion-of-work-on-pripir/"
 ---
 
 On November 1, 2022, the work on PRiPIR, the project for the restoration and translation of game modes, came to an end. Gunter, who was responsible for the implementation, has ceased his activities.

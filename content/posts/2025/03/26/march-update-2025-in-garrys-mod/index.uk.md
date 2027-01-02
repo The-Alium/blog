@@ -7,6 +7,8 @@ tags: ["Source Engine"]
 series: ["Оновлення Garry's Mod"]
 authors:
   - "dendi85"
+aliases:
+  - "/posts/2025-3-march-update-2025-in-garrys-mod/"
 ---
 
 Garry's Mod продовжує тримати планку в 1–2 оновлення на рік. Двадцять шостого березня виходить перше оновлення у 2025 році.

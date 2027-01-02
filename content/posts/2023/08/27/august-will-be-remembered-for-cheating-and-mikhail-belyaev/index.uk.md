@@ -6,6 +6,9 @@ categories: ["Новини Ком'юніті"]
 tags: ["Читерство", "Санкції", "Підрозділи", "Trouble in Terrorist Town", "Відео"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2023-13-august-will-be-remembered-for-cheating-and-mikhail-belyaev/"
+  - "/posts/august-will-be-remembered-for-cheating-and-mikhail-belyaev/"
 ---
 
 На початку серпня, третього числа, у нас було запущено подію Trouble in Terrorist Town з налаштуванням під довгу гру, організатором якої був s4molet1k. Ця подія могла б бути такою ж непримітною, проте саме цьому дню судилося стати важливим в історії Аліумської спільноти через бурхливі обговорення та резонансність ситуації.

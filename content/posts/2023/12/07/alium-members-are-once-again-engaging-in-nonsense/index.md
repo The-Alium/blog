@@ -6,6 +6,10 @@ categories: ["Community Corner"]
 tags: ["Maps", "Trouble in Terrorist Town", "Divisions", "Project Work"]
 authors:
   - "gunter"
+aliases:
+  - "/posts/07-12-23/"
+  - "/posts/2023-17-alium-members-are-once-again-engaging-in-nonsense/"
+  - "/posts/alium-members-are-once-again-engaging-in-nonsense/"
 ---
 
 On November 12, a group of volunteers from the "Polygon 53" division was assembled with the goal of creating a rather unusual local map for the community, involving the participation of four individuals. On December 5, the map ttt_null_rpg_v1 was ultimately published in the Steam Workshop.

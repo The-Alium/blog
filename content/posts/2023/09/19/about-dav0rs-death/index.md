@@ -6,6 +6,9 @@ categories: ["GMod News"]
 tags: ["In Memoriam", "Facepunch"]
 authors:
   - "s8cli"
+aliases:
+  - "/posts/2023-14-about-dav0rs-death/"
+  - "/posts/about-dav0rs-death/"
 ---
 
 Every Garry's Mod player has at least once encountered such an item as a Toolgun, a universal thing that no game session can be complete without. Of course, players had a lot of questions about the functions of this tool, but still, few people asked themselves who is the creator of the Toolgun model that has been present in the game since 2005.

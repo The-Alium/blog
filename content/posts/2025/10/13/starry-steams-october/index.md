@@ -6,6 +6,8 @@ categories: ["Community Corner"]
 tags: ["Divisions", "Moderation", "Community Structure", "Cheating", "Video"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2025-6-starry-steams-october/"
 ---
 
 Hello, you are reading a text written by Erick_Maksimets, and I have returned for the second time. I would like to make a couple of changes and outline some modifications to the group that are gradually coming into effect with my new officer term.

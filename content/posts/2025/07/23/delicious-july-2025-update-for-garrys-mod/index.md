@@ -7,6 +7,8 @@ tags: ["Counter-Strike", "Half-Life"]
 series: ["Garry's Mod Updates"]
 authors:
   - "dendi85"
+aliases:
+  - "/posts/2025-5-delicious-july-2025-update-for-garrys-mod/"
 ---
 
 Today, a mid-sized update is being released for Garry's Mod, which brings one particularly surprising change.

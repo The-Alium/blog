@@ -6,6 +6,8 @@ categories: ["Community Corner"]
 tags: ["Grata System", "Sanctions"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2020-7-the-grata-system-is-now-in-effect/"
 ---
 
 With the issuance of this announcement, the concept of the Grata System officially comes into effect within the group.

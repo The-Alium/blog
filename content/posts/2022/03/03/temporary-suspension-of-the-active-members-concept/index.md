@@ -7,6 +7,8 @@ tags: ["Community Structure"]
 series: ["Community Activists"]
 authors:
   - "flashar"
+aliases:
+  - "/posts/2022-5-temporary-suspension-of-the-active-members-concept/"
 ---
 
 The activists concept lasted exactly one month, but because of the events you all know about, we decided it would be better to postpone it until everything stabilizes and to temporarily bring back the concept of loyal members. Those who had already received the activist role are moved to loyal members.

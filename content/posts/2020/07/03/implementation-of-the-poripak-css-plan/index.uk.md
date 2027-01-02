@@ -7,6 +7,8 @@ tags: ["Проєктна робота", "Карти", "Counter-Strike", "Zombie 
 series: ["ПВРтаПАК"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2020-3-implementation-of-the-poripak-css-plan/"
 ---
 
 У зв'язку з нещодавнім виходом нової версії Zombie Plague з правками Alium, я вирішив започаткувати Проєкт Великої Реставрації та Публікації Архівних Карт Counter-Strike: Source. Коротко кажучи, це проєкт, спрямований на створення серії публікацій старих архівних ZM та ZE карт.

@@ -6,6 +6,8 @@ categories: ["Новини GMod"]
 tags: ["Ігрові режими", "Half-Life", "Майстерня Steam"]
 authors:
   - "dendi85"
+aliases:
+  - "/posts/2024-7-release-of-temporal-assassin/"
 ---
 
 Третього червня, через чотири роки після першого публічного релізу на інших майданчиках, у майстерні Steam вийшов ігровий режим Temporal Assassin, створений розробницею Magenta з команди Digitally Occult.

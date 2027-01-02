@@ -6,6 +6,8 @@ categories: ["Community Corner"]
 tags: ["Localization", "Project Work", "Lakur Court", "Steam"]
 authors:
   - "sereganeon"
+aliases:
+  - "/posts/2025-4-completion-of-translation-project/"
 ---
 
 With the beginning of the anglicization process of the Alium community, there arose a need to translate announcements and current concepts in the Steam group. In this regard, on March 1st, a translation project was initiated, resulting in all announcements and articles being translated into English. The current concepts were codified, took on a slightly different form, and were also fully translated into English.

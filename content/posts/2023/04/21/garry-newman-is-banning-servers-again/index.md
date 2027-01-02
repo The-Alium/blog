@@ -6,6 +6,10 @@ categories: ["GMod News"]
 tags: ["Garry Newman", "Game Servers"]
 authors:
   - "sereganeon"
+aliases:
+  - "/posts/2023-6-garry-newman-is-banning-servers-again/"
+  - "/posts/garry-is-banning-servers-again/"
+  - "/posts/garry-newman-is-banning-servers-again/"
 ---
 
 On April 19th, the well-known developer Garry Newman posted a poll on Twitter regarding the necessity of removing Nazi-themed game modes from the browser servers of Garry's Mod. Unsurprisingly, the majority of respondents voted for removal. This event is noteworthy primarily because it pertains to Garry's Mod, which is not a common topic for Garry, as his Twitter content usually revolves around S&Box or his personal life.

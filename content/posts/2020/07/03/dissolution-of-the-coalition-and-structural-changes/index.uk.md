@@ -6,6 +6,8 @@ categories: ["Новини Ком'юніті"]
 tags: ["Структура спільноти"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2020-4-dissolution-of-the-coalition-and-structural-changes/"
 ---
 
 Після спостереження за ситуацією з ігровою онлайн-спільнотою в Коаліції гравців Alium я зрозумів, що вона не має жодної цінності та заслуговує на розпуск.

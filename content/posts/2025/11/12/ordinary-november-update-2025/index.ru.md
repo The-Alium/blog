@@ -7,6 +7,10 @@ tags: ["Source Engine"]
 series: ["Обновления Garry's Mod"]
 authors:
   - "dendi85"
+aliases:
+  - "/posts/2025-7-ordinary-november-update-2025/"
+  - "/posts/fifth-post/"
+  - "/posts/ordinary-november-update-2025/"
 ---
 
 Можно с уверенностью сказать, что обновление от 12 ноября 2025 года для Garry's Mod станет последним в этом году. Оно вводит небольшое количество маленьких нововведений и большое количество еще более маленьких исправлений различных ошибок.

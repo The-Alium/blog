@@ -6,6 +6,9 @@ categories: ["Community Corner"]
 tags: ["Divisions", "Moderation", "Alium Nook", "Alium Course", "Lakur Court"]
 authors:
   - "dendi85"
+aliases:
+  - "/posts/2023-7-spring-2023-changes-and-results-of-the-center/"
+  - "/posts/spring-2023-changes-and-results-of-the-center/"
 ---
 
 Throughout the spring, numerous changes and events occurred, evenly distributed over the time period. The main event was the departure of Flashar from the position of officer, followed by the disbandment of the "Center" division and the creation of the "Polygon 53" division, with Gunter as its officer.

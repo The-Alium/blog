@@ -6,6 +6,8 @@ categories: ["Community Corner"]
 tags: ["Community Structure", "Grata System", "Moderation"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2021-5-summer-changes/"
 ---
 
 Summer 2021 has arrived, which means that the structure of the group is undergoing some changes that can be outlined in this publication.

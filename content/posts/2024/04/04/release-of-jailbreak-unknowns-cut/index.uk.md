@@ -6,6 +6,9 @@ categories: ["Новини GMod"]
 tags: ["Ігрові режими", "Система Ґрата", "GmodStore"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2024-5-release-of-jailbreak-unknowns-cut/"
+  - "/posts/release-of-jailbreak-unknowns-cut/"
 ---
 
 Протягом кількох місяців Аліумська спільнота допомагала Персоні Ґрата Unknown Developer з розробкою та тестуванням ігрового режиму, який вийшов у майстерні під назвою JailBreak: Unknown's Cut. Сьогодні можна повідомити, що ігровий режим доведено до кінця, і це його офіційний реліз у майстерні Steam.

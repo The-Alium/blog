@@ -6,6 +6,8 @@ categories: ["Новини Ком'юніті"]
 tags: ["Alium Nook", "Erick's Town", "Карти", "Система Ґрата", "Модерація"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2021-4-update-on-alium-nook-and-additional-publications/"
 ---
 
 Сьогодні вийшло заплановане оновлення для карти спільноти Alium Nook, яке додає новий контент для використання. Зокрема, тепер користувачі можуть відвідати кінотеатр, який слугуватиме заміною кінотеатру в Erick's Town.

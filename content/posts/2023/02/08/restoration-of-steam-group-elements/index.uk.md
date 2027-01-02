@@ -6,6 +6,8 @@ categories: ["Новини Ком'юніті"]
 tags: ["Steam", "Valve", "Санкції"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2023-3-restoration-of-steam-group-elements/"
 ---
 
 Наприкінці січня та на початку лютого в Steam-групі було зроблено деякі перетворення, які відновлюють працездатність раніше зламаних функцій завдяки розробникам із Valve.

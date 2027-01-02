@@ -6,6 +6,10 @@ categories: ["Новини GMod"]
 tags: ["Майстерня Steam", "Безпека"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2023-8-viruses-in-the-workshop--round-two/"
+  - "/posts/viruses-in-the-workshop--round-two/"
+  - "/posts/viruses-in-workshop-round-two/"
 ---
 
 Минулого літа в майстерні спостерігалися зміни в багатьох популярних аддонах, які додавали до гри несанкціоновані скримери. Цього літа історія повторюється, поки що в менших масштабах.

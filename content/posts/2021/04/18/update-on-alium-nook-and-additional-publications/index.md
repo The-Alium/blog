@@ -6,6 +6,8 @@ categories: ["Community Corner"]
 tags: ["Alium Nook", "Erick's Town", "Maps", "Grata System", "Moderation"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2021-4-update-on-alium-nook-and-additional-publications/"
 ---
 
 Today, the scheduled update for the community map Alium Nook has been released, adding new content for use. In particular, users can now visit a cinema, which will serve as a replacement for the cinema in Erick's Town.

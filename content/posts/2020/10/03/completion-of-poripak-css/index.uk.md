@@ -7,6 +7,10 @@ tags: ["Проєктна робота", "Карти", "Counter-Strike", "Zombie 
 series: ["ПВРтаПАК"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2020-6-completion-of-poripak-css/"
+  - "/posts/completion-of-poripak-css/"
+  - "/posts/second-post/"
 ---
 
 Завдяки зусиллям нових сил у спільноті Alium, Проєкт Великої Реставрації та Публікації Архівних Карт Counter-Strike: Source дозволив нам закрити заборгованості за старими публікаціями та створити п'ять нових. Усі знайдені карти пройшли перевірку балансу та отримали новий стиль оформлення для майстерні Steam.

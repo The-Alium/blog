@@ -6,6 +6,8 @@ categories: ["GMod News"]
 tags: ["Game Servers"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2024-3-prostir-sandbox-has-closed/"
 ---
 
 On March eleventh, Prostir Sandbox was closed. It was a server that was founded in 2022 by active Ukrainian members of the Garry's Mod community and members of the Alium community, throwing off the shackles of the unnecessary legacy of Russian-speaking communities. For two years, this server provided a large number of players with a place where they could have a relatively good time in the game's original game mode.

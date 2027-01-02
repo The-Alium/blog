@@ -6,6 +6,8 @@ categories: ["Новини Ком'юніті"]
 tags: ["Система Ґрата", "Санкції"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2020-7-the-grata-system-is-now-in-effect/"
 ---
 
 З виданням цього оголошення в групі офіційно набуває чинності концепція Системи Ґрата.

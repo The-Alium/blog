@@ -7,6 +7,8 @@ tags: ["Project Work", "Maps", "Counter-Strike", "Zombie Plague"]
 series: ["PORiPAK"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2020-3-implementation-of-the-poripak-css-plan/"
 ---
 
 Due to the recent release of a new version of Zombie Plague featuring Alium edits, I have decided to initiate the project for the extensive restoration and publication of archived Counter-Strike: Source maps. In short, this is a project aimed at creating a series of publications for old archived ZM and ZE maps.

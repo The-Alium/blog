@@ -1,34 +1,9 @@
 {{- /* How a link to this page looks in Discord, Steam, Telegram and so on.
   baseof.html puts this in place of the theme's own og: and twitter: tags. */ -}}
 {{- $title := .Title | default site.Title -}}
-{{- $text := .Description -}}
-{{- $image := "" -}}
-{{- $large := true -}}
-
-{{- if .IsHome -}}
-  {{- $text = .Params.intro | default $text -}}
-{{- else if eq .Kind "404" -}}
-  {{- $title = i18n "error.404_title" -}}
-  {{- $text = site.Params.description -}}
-{{- else if and (eq .Type "authors") (eq .Kind "term") -}}
-  {{- /* People: the avatar as a small picture beside the text. */ -}}
-  {{- with partial "author-portrait.html" . }}{{ $image = . }}{{ $large = false }}{{ end -}}
-{{- else -}}
-  {{- $images := .Resources.ByType "image" -}}
-  {{- range slice "*feature*" "*cover*" "*thumbnail*" -}}
-    {{- if not $image }}{{ with $images.GetMatch . }}{{ $image = .Fit "1200x1200 jpg q85" }}{{ end }}{{ end -}}
-  {{- end -}}
-{{- end -}}
-
-{{- /* Everything without a picture of its own gets the main image from the home page. */ -}}
-{{- if not $image -}}
-  {{- with site.Home.Resources.GetMatch site.Params.homepage.portrait }}{{ $image = .Fill "1200x630 Center jpg q85" }}{{ end -}}
-{{- end -}}
-
-{{- /* Many posts repeat the title as the description. Use the start of the text instead. */ -}}
-{{- $same := eq (lower $title | strings.TrimRight ".!? ") (lower $text | strings.TrimRight ".!? ") -}}
-{{- if or (not $text) $same }}{{ $text = .Plain | strings.TrimSpace | default site.Params.description }}{{ end -}}
-{{- $text = $text | plainify | htmlUnescape | strings.TrimSpace | truncate 220 | htmlUnescape -}}
+{{- if eq .Kind "404" }}{{ $title = i18n "error.404_title" }}{{ end -}}
+{{- $text := partial "page-description.html" (dict "page" . "length" 220) -}}
+{{- $picture := partial "social-image.html" . }}
 
 <meta name="theme-color" content="{{ site.Params.socialColor | default "#8f5cf5" }}">
 <meta property="og:site_name" content="{{ site.Title }}">
@@ -37,13 +12,13 @@
 <meta property="og:locale" content="{{ index (dict "en" "en_US" "ru" "ru_RU" "uk" "uk_UA") site.Language.Lang }}">
 <meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ $text }}">
-{{- with $image }}
+{{- with $picture }}{{ with .image }}
 <meta property="og:image" content="{{ .Permalink }}">
 <meta property="og:image:width" content="{{ .Width }}">
 <meta property="og:image:height" content="{{ .Height }}">
 <meta property="og:image:alt" content="{{ $title }}">
-{{- end }}
+{{- end }}{{ end }}
 {{- if and .IsPage (not .Date.IsZero) }}
 <meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
 {{- end }}
-<meta name="twitter:card" content="{{ cond $large "summary_large_image" "summary" }}">
+<meta name="twitter:card" content="{{ cond (and $picture $picture.large) "summary_large_image" "summary" }}">

@@ -6,6 +6,8 @@ categories: ["GMod News"]
 tags: ["Garry Newman"]
 authors:
   - "s8cli"
+aliases:
+  - "/posts/2024-12-the-best-selling-pc-exclusive-of-all-time/"
 ---
 
 Recently, on September 12, the gaming community was shaken by unexpected news published on the official Garry’s Mod Twitter page, where it was clearly stated that the game holds the official status of one of the best-selling PC exclusives in history. This news might not have garnered such widespread attention if it weren't for one significant detail—the game has been included in the Guinness World Records.

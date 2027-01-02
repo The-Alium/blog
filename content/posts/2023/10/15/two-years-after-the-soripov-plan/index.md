@@ -7,6 +7,9 @@ tags: ["Project Work", "Steam Workshop", "Rubat"]
 series: ["SORIP"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2023-15-two-years-after-the-soripov-plan/"
+  - "/posts/two-years-after-the-soripov-plan/"
 ---
 
 More than two years ago, the SORIP plan was completed, aimed at addressing mass violations in the guides section of Garry's Mod. Analyzing the long-term consequences of the events related to the Soripov Plan, both negative and positive changes can be noted two years after the plan's conclusion and the release of a video on how developers confront the community.

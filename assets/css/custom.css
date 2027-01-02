@@ -573,6 +573,12 @@ body > header {
 .post-facts .icon {
     font-size: 1.1rem;
 }
+
+/* Hidden until the count arrives, or for good if it can't be loaded. */
+.post-views:has(> [id^="views_"]:empty) {
+    visibility: hidden;
+}
+
 .post-preview h2 {
     font-size: clamp(1.25rem, 1.65vw, 1.55rem);
     font-weight: 690;

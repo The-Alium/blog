@@ -7,6 +7,8 @@ tags: ["Divisions", "Grata System", "Tournaments", "Video"]
 series: ["The Alium Results"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2022-1-results-of-the-alium-in-2021/"
 ---
 
 With the end of the year, you have the opportunity to read additional information about the events that took place from the beginning to the end of 2021.

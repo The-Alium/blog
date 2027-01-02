@@ -66,8 +66,16 @@
     {{ if not .Date.IsZero }}
       <span>{{ partial "icon.html" "tio-calendar-event" }} {{ partial "meta/date.html" .Date }}</span>
     {{ end }}
-    {{ if and .ReadingTime ( .Params.showReadingTime | default site.Params.article.showReadingTime ) }}
-      <span>{{ partial "icon.html" "tio-clock" }} {{ partial "meta/reading-time.html" . }}</span>
+    {{ if and .File (not .Params.externalUrl) (.Params.showViews | default site.Params.article.showViews) }}
+      {{/* The theme's firebase.js puts the number into the inner span. All translations share one counter,
+        named after the post's folder. */}}
+      {{ $counter := .File.Path }}
+      {{ range .AllTranslations }}{{ $counter = replace $counter (print "." .Language.Lang ".md") ".md" }}{{ end }}
+      <span class="post-views" title="{{ i18n "article.views_title" }}">
+        {{ partial "icon.html" "tio-eye" }}
+        <span class="sr-only">{{ i18n "article.views_title" }}:</span>
+        <span id="views_{{ $counter }}"></span>
+      </span>
     {{ end }}
     {{ if and .Draft site.Params.article.showDraftLabel }}
       {{ partial "badge.html" (i18n "article.draft" | emojify) }}

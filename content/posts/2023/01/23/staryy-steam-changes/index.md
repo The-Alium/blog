@@ -6,6 +6,8 @@ categories: ["Community Corner"]
 tags: ["Divisions", "Moderation", "Community Structure", "Sanctions", "Alium Nook"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2023-1-staryy-steam-changes/"
 ---
 
 I have returned and made several changes in the group following the completion of the gathering. You can find more detailed results in the FosFor discussion. The Staryy Steam division has been reformed, and the Flashar division is now called the Center.

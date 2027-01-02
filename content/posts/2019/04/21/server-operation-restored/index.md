@@ -7,6 +7,8 @@ tags: ["Game Servers", "Counter-Strike"]
 series: ["Community Server"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2019-2-server-operation-restored/"
 ---
 
 The server operations have been restored, and now you can play on the server without any issues. Currently, we have a stable situation on the server, so you don't need to worry too much about it.

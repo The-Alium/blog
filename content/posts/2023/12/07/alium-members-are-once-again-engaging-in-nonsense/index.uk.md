@@ -6,6 +6,10 @@ categories: ["Новини Ком'юніті"]
 tags: ["Карти", "Trouble in Terrorist Town", "Підрозділи", "Проєктна робота"]
 authors:
   - "gunter"
+aliases:
+  - "/posts/07-12-23/"
+  - "/posts/2023-17-alium-members-are-once-again-engaging-in-nonsense/"
+  - "/posts/alium-members-are-once-again-engaging-in-nonsense/"
 ---
 
 Дванадцятого листопада було зібрано групу добровольців із членів підрозділу «Полігон 53», яка поставила перед собою завдання створити доволі незвичну локальну карту для ком'юніті; над її створенням працювали 4 особи. П'ятого грудня в майстерні Steam зрештою було опубліковано карту ttt_null_rpg_v1.

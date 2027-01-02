@@ -7,6 +7,8 @@ tags: ["Rubat", "Security", "Steam Workshop"]
 series: ["Garry's Mod Updates"]
 authors:
   - "sereganeon"
+aliases:
+  - "/posts/2024-1-minor-game-update-from-rubat/"
 ---
 
 On January 4, towards the end of the day, a new minor update for Garry's Mod was released, the announcement of which didn't even bother to include an image in the game's main menu. It could have been considered insignificant if not for one important change that was initially not even recorded in the changelog. For security reasons, Rubat removed the debug function library, which was used by many not only for simple add-ons but also for entire game modes and servers, including anti-cheat systems for those servers.

@@ -7,6 +7,8 @@ tags: ["Erick's Town", "Maps", "Video"]
 series: ["Community Server"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2019-5-fifth-easter-egg-on-ericks-town/"
 ---
 
 Although the server is no longer active, the fifth Easter egg on Erick's Town is now widely known.

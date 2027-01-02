@@ -7,6 +7,8 @@ tags: ["Project Work", "Steam Workshop", "Rubat"]
 series: ["SORIP"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2021-8-implementation-of-the-sorip-plan/"
 ---
 
 In light of the restoration of project activity within the community, the implementation of the "SORIP" plan is announced.

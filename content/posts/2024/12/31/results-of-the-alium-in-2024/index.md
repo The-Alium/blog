@@ -7,6 +7,8 @@ tags: ["Video"]
 series: ["The Alium Results"]
 authors:
   - "sereganeon"
+aliases:
+  - "/posts/2024-16-results-of-the-alium-in-2024/"
 ---
 
 The year 2024 has come to an end. This year has seen many joyful as well as sad events. Numerous occurrences took place in The Alium and beyond, including in Garry's Mod.

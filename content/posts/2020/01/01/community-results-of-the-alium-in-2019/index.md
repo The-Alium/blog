@@ -7,6 +7,8 @@ tags: ["Community Structure", "Erick's Town", "Zombie Plague"]
 series: ["The Alium Results"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2020-1-community-results-of-the-alium-in-2019/"
 ---
 
 As the year comes to a close, you have the opportunity to read additional information about the events that took place from the closure of GearAlium to the end of 2019. The Coalition of Players consists of 12 members, seven of whom are active players. Ten detailed discussions have been written on the group forum, Erick's Town received five major updates, three highly detailed guides were created, and 16 videos were produced.

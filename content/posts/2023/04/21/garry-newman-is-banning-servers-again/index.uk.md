@@ -6,6 +6,10 @@ categories: ["Новини GMod"]
 tags: ["Garry Newman", "Ігрові сервери"]
 authors:
   - "sereganeon"
+aliases:
+  - "/posts/2023-6-garry-newman-is-banning-servers-again/"
+  - "/posts/garry-is-banning-servers-again/"
+  - "/posts/garry-newman-is-banning-servers-again/"
 ---
 
 Дев'ятнадцятого квітня небезвідомий розробник Гаррі Ньюман опублікував у Twitter пост з опитуванням щодо необхідності видаляти ігрові режими з нацистською тематикою з браузера серверів Garry's Mod. Звісно ж, більшість опитаних проголосувала за видалення. Ця подія цікава щонайменше тим, що пост стосувався Garry's Mod, а для Гаррі це не звична справа, адже звичайний контент його акаунта в Twitter, як правило, стосується S&Box або його особистого життя.

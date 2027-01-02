@@ -7,6 +7,8 @@ tags: ["Zombie Plague", "Grata System", "Tournaments", "Lakur Court", "Video"]
 series: ["The Alium Results"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2021-1-results-of-the-alium-community-in-2020/"
 ---
 
 With the end of the year, you have the opportunity to read additional information about the events that took place from the beginning to the end of 2020.

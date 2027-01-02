@@ -6,6 +6,9 @@ categories: ["GMod News"]
 tags: ["Steam Workshop"]
 authors:
   - "dendi85"
+aliases:
+  - "/posts/2025-1-the-public-release-of-gwater-2-version-1.0/"
+  - "/posts/the-public-release-of-gwater-2-version-1.0/"
 ---
 
 More than a year and a half ago, in June 2023, Meetric began from scratch the development and rethinking of his previous addon that added dynamic water. For a long time, the progress of the development was regularly published on his YouTube channel, and access to the early version was provided through Patreon and Boosty. On January 11th, 2025, the final version of GWater 2 was released in the workshop.

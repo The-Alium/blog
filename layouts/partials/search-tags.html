@@ -1,0 +1,12 @@
+{{- /* Title and description for search engines, and the language for everyone who reads none of ours. */ -}}
+{{- $name := .Params.seoTitle | default .Title -}}
+{{- if eq .Kind "404" }}{{ $name = i18n "error.404_title" }}{{ end -}}
+{{- $title := printf "%s · %s" $name site.Title -}}
+{{- if .IsHome }}{{ $title = .Params.seoTitle | default site.Title }}{{ end }}
+<title>{{ $title | plainify | htmlUnescape }}</title>
+<meta name="description" content="{{ partial "page-description.html" (dict "page" . "length" 160) }}">
+{{- if and .IsTranslated (ne .Kind "404") }}
+  {{- range where .AllTranslations "Language.Lang" hugo.Sites.Default.Language.Lang }}
+<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+  {{- end }}
+{{- end }}

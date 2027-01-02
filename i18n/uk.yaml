@@ -19,6 +19,7 @@ article:
     few: "{{ .Count }} слова"
     many: "{{ .Count }} слів"
     other: "{{ .Count }} слова"
+  views_title: "Перегляди"
   views:
     one: "{{ .Count }} перегляд"
     few: "{{ .Count }} перегляди"

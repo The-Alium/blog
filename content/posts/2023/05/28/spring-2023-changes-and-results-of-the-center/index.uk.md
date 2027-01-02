@@ -6,6 +6,9 @@ categories: ["Новини Ком'юніті"]
 tags: ["Підрозділи", "Модерація", "Alium Nook", "Alium Course", "Лакурський суд"]
 authors:
   - "dendi85"
+aliases:
+  - "/posts/2023-7-spring-2023-changes-and-results-of-the-center/"
+  - "/posts/spring-2023-changes-and-results-of-the-center/"
 ---
 
 За весну відбулося чимало змін і подій, рівномірно розподілених у часі. Головною подією став відхід Flashar з посади офіцера, подальше розформування підрозділу «Центр» і створення підрозділу «Полігон 53», офіцером якого став Gunter.

@@ -7,6 +7,8 @@ tags: ["Проєктна робота", "Майстерня Steam", "Rubat"]
 series: ["СОРИП"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2021-8-implementation-of-the-sorip-plan/"
 ---
 
 У світлі відновлення проєктної активності в спільноті оголошується про запровадження плану "СОРИП".

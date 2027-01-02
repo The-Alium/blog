@@ -7,6 +7,11 @@ tags: ["Видео"]
 series: ["Результаты The Alium"]
 authors:
   - "s8cli"
+aliases:
+  - "/posts/2023-18-the-results-of-the-alium-in-2023/"
+  - "/posts/31-12-23/"
+  - "/posts/results-of-the-alium-in-2023/"
+  - "/posts/the-results-of-the-alium-in-2023/"
 ---
 
 Дорогие участники Алиума, очередной год был подведён к концу. За этот год было множество как радостных, так и печальных событий. Множество немаловажных новостей были озвучены как в Алиуме, так и в самом Garry's Mod.

@@ -6,6 +6,8 @@ categories: ["Новини GMod"]
 tags: ["Ігрові режими", "Майстерня Steam"]
 authors:
   - "dendi85"
+aliases:
+  - "/posts/2024-9-autoconcern-renault-and-garrys-mod/"
 ---
 
 Майстерня Steam знову поповнюється цікавим ігровим режимом від Zet0r — творця nZombies, You Touched it Last, Cops and Runners.

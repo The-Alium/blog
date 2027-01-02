@@ -7,6 +7,8 @@ tags: ["Counter-Strike", "Half-Life"]
 series: ["Оновлення Garry's Mod"]
 authors:
   - "dendi85"
+aliases:
+  - "/posts/2025-5-delicious-july-2025-update-for-garrys-mod/"
 ---
 
 Сьогодні в Garry's Mod виходить оновлення середньої наповненості, яке, однак, здійснює одну дуже дивовижну зміну.

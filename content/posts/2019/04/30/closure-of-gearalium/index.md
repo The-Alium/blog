@@ -7,6 +7,8 @@ tags: ["Game Servers"]
 series: ["Community Server"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2019-4-closure-of-gearalium/"
 ---
 
 Good day, today I am here to share some rather neutral news. The server rental period has come to an end, and there is no desire to continue hosting the server. In principle, I could have asked the system administrator to extend the rental for another month or more, but in recent days, the online player count has dropped from an average of eight to four players.

@@ -6,6 +6,9 @@ categories: ["Community Corner"]
 tags: ["Cheating", "Sanctions", "Divisions", "Trouble in Terrorist Town", "Video"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2023-13-august-will-be-remembered-for-cheating-and-mikhail-belyaev/"
+  - "/posts/august-will-be-remembered-for-cheating-and-mikhail-belyaev/"
 ---
 
 At the beginning of August, on the third day of the month, we launched a Trouble in Terrorist Town event organized by s4molet1k for a long-term game. This event could have been just another unremarkable occurrence; however, that day was destined to become significant in the history of the Alium community due to heated discussions and the resonance of the situation.

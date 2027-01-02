@@ -7,6 +7,8 @@ tags: ["Локалізація", "Trouble in Terrorist Town"]
 series: ["Оновлення Garry's Mod"]
 authors:
   - "chebrik"
+aliases:
+  - "/posts/2023-2-january-2023-update-for-garrys-mod/"
 ---
 
 Після семи місяців відсутності активності в розробці виходить невелике січневе оновлення для Garry's Mod, яке додає покращення до гри.

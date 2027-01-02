@@ -1,0 +1,53 @@
+{{- /* Page data for search engines (schema.org), in place of the theme's version,
+  which calls every page an article and the community a person without a name. */ -}}
+{{- if ne .Kind "404" -}}
+{{- $page := . -}}
+{{- $home := site.Home.Permalink -}}
+{{- $lang := site.Language.Lang -}}
+{{- $text := partial "page-description.html" (dict "page" . "length" 300) -}}
+
+{{- $links := slice -}}
+{{- range site.Menus.main }}{{ if findRE `steamcommunity\.com/groups/|discord\.gg/` .URL }}{{ $links = $links | append .URL }}{{ end }}{{ end -}}
+{{- range site.Menus.footer }}{{ if findRE `steamcommunity\.com/groups/|discord\.gg/` .URL }}{{ $links = $links | append .URL }}{{ end }}{{ end -}}
+{{- $org := dict "@type" "Organization" "@id" (print hugo.Sites.Default.Home.Permalink "#organization") "name" site.Title "url" hugo.Sites.Default.Home.Permalink -}}
+{{- with resources.Get site.Params.logo }}{{ $org = merge $org (dict "logo" .Permalink) }}{{ end -}}
+{{- with $links | uniq }}{{ $org = merge $org (dict "sameAs" .) }}{{ end -}}
+
+{{- $main := dict "@type" "WebPage" "name" .Title "url" .Permalink "description" $text "inLanguage" $lang -}}
+{{- if .IsHome -}}
+  {{- $main = merge $main (dict "@type" "WebSite" "@id" (print .Permalink "#website") "name" site.Title "publisher" $org) -}}
+{{- else if and (eq .Type "authors") (eq .Kind "term") -}}
+  {{- $person := dict "@type" "Person" "@id" (print .Permalink "#person") "name" .Title "url" .Permalink "description" $text -}}
+  {{- with partial "author-portrait.html" . }}{{ $person = merge $person (dict "image" .Permalink) }}{{ end -}}
+  {{- with index hugo.Data.authors .Data.Term -}}
+    {{- $profiles := slice -}}
+    {{- range .social }}{{ range $url := . }}{{ if strings.HasPrefix $url "http" }}{{ $profiles = $profiles | append $url }}{{ end }}{{ end }}{{ end -}}
+    {{- with $profiles }}{{ $person = merge $person (dict "sameAs" .) }}{{ end -}}
+  {{- end -}}
+  {{- $main = merge $main (dict "@type" "ProfilePage" "mainEntity" $person) -}}
+{{- else if not .IsPage -}}
+  {{- $main = merge $main (dict "@type" "CollectionPage" "isPartOf" (dict "@id" (print $home "#website"))) -}}
+{{- else if eq .Section "posts" -}}
+  {{- $authors := slice -}}
+  {{- range .GetTerms "authors" }}{{ $authors = $authors | append (dict "@type" "Person" "@id" (print .Permalink "#person") "name" .Title "url" .Permalink) }}{{ end -}}
+  {{- $main = dict "@type" "BlogPosting" "headline" .Title "url" .Permalink "mainEntityOfPage" .Permalink "description" $text "inLanguage" $lang
+    "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00") "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")
+    "author" ($authors | default $org) "publisher" $org -}}
+  {{- with .Params.tags }}{{ $main = merge $main (dict "keywords" .) }}{{ end -}}
+  {{- with partial "social-image.html" $page }}{{ $main = merge $main (dict "image" .image.Permalink) }}{{ end -}}
+{{- else if eq .Section "units" -}}
+  {{- $main = merge $main (dict "about" (dict "@type" "Organization" "name" .Title "description" $text)) -}}
+{{- end -}}
+{{- $data := slice (merge (dict "@context" "https://schema.org") $main) -}}
+
+{{- if not .IsHome -}}
+  {{- $trail := slice -}}
+  {{- range .Ancestors.Reverse }}{{ if not .IsHome }}{{ $trail = $trail | append . }}{{ end }}{{ end -}}
+  {{- $items := slice -}}
+  {{- range $i, $step := $trail | append $page -}}
+    {{- $items = $items | append (dict "@type" "ListItem" "position" (add $i 1) "name" $step.Title "item" $step.Permalink) -}}
+  {{- end -}}
+  {{- $data = $data | append (dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items) -}}
+{{- end }}
+<script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
+{{- end -}}

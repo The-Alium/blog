@@ -6,6 +6,8 @@ categories: ["Community Corner"]
 tags: ["Community Structure", "Discord", "Video"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2021-7-about-the-structure-of-the-alium-community/"
 ---
 
 Yesterday, a video was released that was entirely dedicated to the structure of Alium. If you previously had any confusion about the internal workings of the group, you can watch this video to gain a better understanding of the overall picture.

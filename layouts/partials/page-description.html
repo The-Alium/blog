@@ -1,0 +1,10 @@
+{{- /* The one or two sentences that describe a page in search results and link previews.
+  Takes a dict: "page", and "length" in characters. */ -}}
+{{- $page := .page -}}
+{{- $text := $page.Description -}}
+{{- if $page.IsHome }}{{ $text = $page.Params.intro | default $text }}{{ end -}}
+{{- if eq $page.Kind "404" }}{{ $text = site.Params.description }}{{ end -}}
+{{- /* Many posts repeat the title as the description. Use the start of the text instead. */ -}}
+{{- $same := eq (lower $page.Title | strings.TrimRight ".!? ") (lower $text | strings.TrimRight ".!? ") -}}
+{{- if or (not $text) $same }}{{ $text = $page.Plain | strings.TrimSpace | default site.Params.description }}{{ end -}}
+{{- return ($text | plainify | htmlUnescape | strings.TrimSpace | truncate .length | htmlUnescape) -}}

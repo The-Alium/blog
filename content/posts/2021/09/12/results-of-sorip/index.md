@@ -7,6 +7,8 @@ tags: ["Project Work", "Steam Workshop", "Rubat", "Grata System"]
 series: ["SORIP"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2021-10-results-of-sorip/"
 ---
 
 After 44 days since the start of SORIP, we have completed the collection of the registry for 1,000 publications, spending 7 of those days waiting for a response from Rubat regarding the list. As a result, we did not achieve the main goal of the plan, but we still gathered the necessary information for use in the public domain to justify certain actions that will be taken on our part in the future.

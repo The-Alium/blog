@@ -6,6 +6,8 @@ categories: ["Community Corner"]
 tags: ["Gamemodes", "Half-Life", "Project Work"]
 authors:
   - "dendi85"
+aliases:
+  - "/posts/2026-2-release-of-half-life-deathmatch/"
 ---
 
 For a long time, our community had been developing a gamemode focused on firefights on Crossfire and, occasionally, on other maps. Today, however, we are ready to announce that development has been completed and the Half-Life: Deathmatch gamemode is officially released.

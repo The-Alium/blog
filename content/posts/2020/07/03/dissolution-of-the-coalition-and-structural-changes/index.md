@@ -6,6 +6,8 @@ categories: ["Community Corner"]
 tags: ["Community Structure"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2020-4-dissolution-of-the-coalition-and-structural-changes/"
 ---
 
 After observing the situation with the playable online community in the Coalition of Alium Players, I realized that it holds no value and deserves to be dissolved.

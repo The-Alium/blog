@@ -6,6 +6,8 @@ categories: ["Community Corner"]
 tags: ["Tournaments", "Lakur Court"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2020-8-the-tournament-system-is-now-in-effect/"
 ---
 
 Following yesterday's test tournament for Quake III FFA, a decision has been made to fully implement the concept of a tournament system within the Alium community. In the future, the registration system for participants will be refined. The option to write rules for any custom mode is still available.

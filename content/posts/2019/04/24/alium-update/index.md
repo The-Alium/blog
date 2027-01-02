@@ -7,6 +7,8 @@ tags: ["Game Servers", "Maps", "Gamemodes", "Counter-Strike"]
 series: ["Community Server"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2019-3-alium+++-update/"
 ---
 
 Currently, we are considering the possibility of adding some fun files to the server. If you would like to express your opinion on this idea, support it, or dismiss it, we invite you to join our server!

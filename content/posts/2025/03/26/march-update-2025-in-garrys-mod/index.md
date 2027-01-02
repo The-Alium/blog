@@ -7,6 +7,8 @@ tags: ["Source Engine"]
 series: ["Garry's Mod Updates"]
 authors:
   - "dendi85"
+aliases:
+  - "/posts/2025-3-march-update-2025-in-garrys-mod/"
 ---
 
 Garry's Mod continues to maintain a standard of 1-2 updates per year. The first update of 2025 will be released on March 26.

@@ -6,6 +6,8 @@ categories: ["GMod News"]
 tags: ["Gamemodes", "Half-Life", "Steam Workshop"]
 authors:
   - "dendi85"
+aliases:
+  - "/posts/2024-7-release-of-temporal-assassin/"
 ---
 
 On June 3, four years after its first public release on other platforms, the game mode Temporal Assassin, created by developer Magenta from the Digitally Occult team, was released in the Steam Workshop.

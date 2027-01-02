@@ -6,6 +6,8 @@ categories: ["Новини Ком'юніті"]
 tags: ["Структура спільноти", "Турніри", "Лакурський суд", "Модерація", "Discord"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2021-2-cancellation-of-several-concepts-in-the-community/"
 ---
 
 У результаті кількаденних обговорень чинні модератори The Alium вирішили припинити підтримку Системи Лояльності.

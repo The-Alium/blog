@@ -6,6 +6,8 @@ categories: ["GMod News"]
 tags: ["Game Servers", "Rubat"]
 authors:
   - "boblikut"
+aliases:
+  - "/posts/2023-4-how-schoolkids-were-stripped-on-darkrp-servers/"
 ---
 
 A recent storm of reactions in the community was caused by a scandal between the owners and active members of the VastRP, UmbrellaRP and MagicRP servers and a schoolboy nicknamed KABANCHIK. According to Podslushano Garry's Mod, on the nineteenth of January an incident occurred involving an offer of a project staff privilege in exchange for a naked dance by the aforementioned player. He agreed.

@@ -6,6 +6,9 @@ categories: ["Community Corner"]
 tags: ["Video", "Community Structure"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2024-10-the-history-of-the-alium-community-now-on-aliumculture/"
+  - "/posts/the-history-of-the-alium-community-now-on-aliumculture/"
 ---
 
 Hello! Today, a 50-minute video detailing the events in The Alium Community from 2018 to the present day was released on the AliumCulture channel, available in Russian. If you are interested in The Alium or any unconventional movements in Garry's Mod, this is a great way to spend an hour of your life for general knowledge.

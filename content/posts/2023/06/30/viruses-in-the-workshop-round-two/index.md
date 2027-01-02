@@ -6,6 +6,10 @@ categories: ["GMod News"]
 tags: ["Steam Workshop", "Security"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2023-8-viruses-in-the-workshop--round-two/"
+  - "/posts/viruses-in-the-workshop--round-two/"
+  - "/posts/viruses-in-workshop-round-two/"
 ---
 
 Last summer, the workshop saw changes to many popular add-ons that introduced unauthorized screamers into the game. This summer, the story is repeating itself, albeit on a smaller scale.

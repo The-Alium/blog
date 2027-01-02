@@ -7,6 +7,8 @@ tags: ["Localization", "Trouble in Terrorist Town"]
 series: ["Garry's Mod Updates"]
 authors:
   - "chebrik"
+aliases:
+  - "/posts/2023-2-january-2023-update-for-garrys-mod/"
 ---
 
 After seven months of inactivity in development, a small January update for Garry's Mod has been released, introducing various improvements to the game.

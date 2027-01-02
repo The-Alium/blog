@@ -6,6 +6,10 @@ categories: ["GMod Новости"]
 tags: ["Мастерская Steam", "Безопасность"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2023-8-viruses-in-the-workshop--round-two/"
+  - "/posts/viruses-in-the-workshop--round-two/"
+  - "/posts/viruses-in-workshop-round-two/"
 ---
 
 Прошлым летом в мастерской наблюдались изменения множества популярных аддонов, которые добавляли несанкционированные скримеры в игру. Этим летом история повторяется пока что в меньших масштабах.

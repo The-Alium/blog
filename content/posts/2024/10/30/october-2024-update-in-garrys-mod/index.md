@@ -7,6 +7,8 @@ tags: ["Localization", "Source Engine"]
 series: ["Garry's Mod Updates"]
 authors:
   - "s8cli"
+aliases:
+  - "/posts/2024-13-october-2024-update-in-garrys-mod/"
 ---
 
 The upcoming update was known about a week before its release. On the 29th—seven days after the previous post—the update itself was released, which will be discussed in this report.

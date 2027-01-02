@@ -1,5 +1,6 @@
 ---
 title: "The Alium Community"
+seoTitle: "The Alium · Garry’s Mod community"
 description: "The Alium Community is an international group of players who organize various projects and simply have a great time together."
 intro: "An international community of Garry’s Mod players and developers. Playing non-roleplay gamemodes and drinking tea since 2018."
 ---

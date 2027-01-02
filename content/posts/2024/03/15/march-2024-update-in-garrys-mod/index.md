@@ -7,6 +7,8 @@ tags: ["Steam Workshop"]
 series: ["Garry's Mod Updates"]
 authors:
   - "s8cli"
+aliases:
+  - "/posts/2024-4-march-2024-update-in-garrys-mod/"
 ---
 
 On February 28, the developers of Garry's Mod released a news post requesting assistance in identifying issues in a new update scheduled for March 13. When March 13 arrived, the update was officially published as a separate news entry on the game's portal. This patch introduced a substantial number of changes, fixes, and additions — far more extensive than those delivered over the previous six months.

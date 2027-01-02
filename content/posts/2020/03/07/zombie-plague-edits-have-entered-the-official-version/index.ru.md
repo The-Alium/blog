@@ -6,6 +6,8 @@ categories: ["Новости Сообщества"]
 tags: ["Zombie Plague", "Игровые режимы", "Локализация", "Мастерская Steam"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2020-2-zombie-plague-edits-have-entered-the-official-version/"
 ---
 
 Наконец-то, после нескольких месяцев разработки совместно с The Fire Fuchs, редакции баланса, переводы на украинский и русский языки, некоторые фишки, исправление ошибок перекочевали в официальную Steam Workshop версию Zombie Plague.

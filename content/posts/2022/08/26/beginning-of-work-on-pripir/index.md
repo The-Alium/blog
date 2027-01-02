@@ -7,6 +7,8 @@ tags: ["Project Work", "Gamemodes", "Localization"]
 series: ["PRiPIR"]
 authors:
   - "flashar"
+aliases:
+  - "/posts/2022-7-beginning-of-work-on-pripir/"
 ---
 
 We are starting work on our second project of the year (what a feat) - PRiPIR (Project for the Restoration and Translation of Game Modes).

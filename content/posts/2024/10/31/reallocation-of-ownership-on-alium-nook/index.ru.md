@@ -6,6 +6,8 @@ categories: ["Новости Сообщества"]
 tags: ["Alium Nook", "Карты"]
 authors:
   - "dendi85"
+aliases:
+  - "/posts/2024-14-reallocation-of-ownership-on-alium-nook/"
 ---
 
 Тридцать первого октября 2024 года состоялся релиз, кардинально новой версии Alium Nook от DefaultOS, который разрабатывался около года.

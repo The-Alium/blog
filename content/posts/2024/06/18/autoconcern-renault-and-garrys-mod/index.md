@@ -6,6 +6,8 @@ categories: ["GMod News"]
 tags: ["Gamemodes", "Steam Workshop"]
 authors:
   - "dendi85"
+aliases:
+  - "/posts/2024-9-autoconcern-renault-and-garrys-mod/"
 ---
 
 The Steam Workshop is once again being enriched with an intriguing game mode from Zet0r — the creator of nZombies, You Touched it Last, Cops and Runners.

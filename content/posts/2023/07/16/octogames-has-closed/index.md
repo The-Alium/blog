@@ -6,6 +6,9 @@ categories: ["GMod News"]
 tags: ["Game Servers"]
 authors:
   - "gunter"
+aliases:
+  - "/posts/2023-10-octogames-has-closed/"
+  - "/posts/octogames-has-closed/"
 ---
 
 On June 14th, the Discord server OctoGames, owned by Wani4ka, announced the closure of the OctoGames gaming server. Despite expressions of disappointment, most users were indifferent, as the server had remained empty for a long time, and interest in the project had waned among the majority of players.

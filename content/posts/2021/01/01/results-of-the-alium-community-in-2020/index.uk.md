@@ -7,6 +7,8 @@ tags: ["Zombie Plague", "Система Ґрата", "Турніри", "Лаку
 series: ["Результати The Alium"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2021-1-results-of-the-alium-community-in-2020/"
 ---
 
 З закінченням року у вас є можливість ознайомитися з додатковою інформацією про події, що відбулися з початку і до кінця 2020 року.

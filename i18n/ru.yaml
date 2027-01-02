@@ -15,6 +15,7 @@ article:
   word_count:
     one: "{{ .Count }} слово"
     other: "{{ .Count }} слов"
+  views_title: "Просмотры"
   views:
     one: "{{ .Count }} просмотр"
     other: "{{ .Count }} просмотров"

@@ -7,6 +7,10 @@ tags: ["Проектная работа", "Карты", "Counter-Strike", "Мо�
 series: ["ПОРиПАК"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/03-post/"
+  - "/posts/2020-5-failure-of-poripak-css/"
+  - "/posts/failure-of-poripak-css/"
 ---
 
 В связи с незаинтересованностью сообщества к выполнению какой-то элементарной групповой работы, я вынужден объявить о провале Проекта Обширной Реставрации и Публикации Архивных карт Counter-Strike:Source и начать поиск новых игроков.

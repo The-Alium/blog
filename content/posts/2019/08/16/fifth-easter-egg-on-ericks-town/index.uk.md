@@ -7,6 +7,8 @@ tags: ["Erick's Town", "Карти", "Відео"]
 series: ["Сервер Ком'юніті"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2019-5-fifth-easter-egg-on-ericks-town/"
 ---
 
 Хоч сервера вже й немає, але тепер п'ята пасхалка на Erick's Town стала загальновідомою.

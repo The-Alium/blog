@@ -7,6 +7,8 @@ tags: ["Project Work", "Maps", "Counter-Strike", "Zombie Plague"]
 series: ["PORiPAK"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2022-3-beginning-of-the-second-poripak/"
 ---
 
 After several days of well-deserved rest, we are returning to local project work - the Plan for the Extensive Restoration and Publication of Archived Maps for Counter-Strike: Source.

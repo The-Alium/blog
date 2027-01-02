@@ -6,6 +6,9 @@ categories: ["GMod News"]
 tags: ["Half-Life", "Valve", "Anniversaries", "Video"]
 authors:
   - "dendi85"
+aliases:
+  - "/posts/2024-15-half-life-2s-20th-anniversary/"
+  - "/posts/half-life-2s-20th-anniversary/"
 ---
 
 Almost a year ago, on November 19th, 2023, the first part of Half-Life celebrated its 25th anniversary. In honor of this, Valve created a special online page, released a global update for the game, and published a documentary. On November 16th, 2024, Half-Life 2 celebrates its 20th anniversary, and Valve is following a similar celebration plan.

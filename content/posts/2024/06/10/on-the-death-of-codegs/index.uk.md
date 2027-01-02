@@ -6,6 +6,8 @@ categories: ["Новини GMod"]
 tags: ["Некрологи", "Facepunch"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2024-8-on-the-death-of-code_gs/"
 ---
 
 Розробник code_gs загинув в автокатастрофі п'ятнадцятого квітня в місті Дентон, Техас. Спільноті стало відомо про це лише в червні з поста в каналі новин на Discord-сервері Garry's Mod.

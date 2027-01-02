@@ -7,6 +7,10 @@ tags: ["Project Work", "Maps", "Counter-Strike", "Zombie Plague", "Steam Worksho
 series: ["PORiPAK"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2020-6-completion-of-poripak-css/"
+  - "/posts/completion-of-poripak-css/"
+  - "/posts/second-post/"
 ---
 
 Thanks to the efforts of the new forces within the Alium community, the extensive restoration and publication project for Counter-Strike Source maps has allowed us to settle outstanding debts from old publications and create five new ones. All discovered maps underwent balance checks and received new designs for the Steam workshop.

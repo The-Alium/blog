@@ -16,6 +16,7 @@ article:
   word_count:
     one: "{{ .Count }} word"
     other: "{{ .Count }} words"
+  views_title: "Views"
   views:
     one: "{{ .Count }} view"
     other: "{{ .Count }} views"

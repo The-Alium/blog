@@ -6,6 +6,9 @@ categories: ["Community Corner"]
 tags: ["Steam", "Valve", "Discord", "Localization"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2026-1-steam-community-is-broken-in-many-ways/"
+  - "/posts/2026-1-steam-functionality-has-broken-down/"
 ---
 
 For years, Steam provided users with tools to organize their communities through groups directly in the browser of its digital game store. Valve actively tried to expand Steam functionality to cement its dominance in the videogame market and, in doing so, prevent users from engaging with other platforms. Over time, however, when it became clear that other digital game stores such as Epic Games Store or Microsoft Store were unable to challenge Steam monopoly, Valve realized the market was under control and that no real effort was necessary, ultimately leading to a partial abandonment of support for various community features.

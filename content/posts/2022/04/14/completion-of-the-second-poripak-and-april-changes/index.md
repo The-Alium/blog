@@ -7,6 +7,8 @@ tags: ["Project Work", "Zombie Plague", "Community Structure", "Grata System", "
 series: ["PORiPAK"]
 authors:
   - "flashar"
+aliases:
+  - "/posts/2022-6-completion-of-the-second-poripak-and-april-changes/"
 ---
 
 Recently, the second project for the restoration and publication of archived maps came to an end. Due to the completion of PORiPAK, a ban on creating events for the Zombie Plague mode has been introduced for a month. Those responsible for the implementation of PORiPAK, namely SoR_Ge and CyberKaiser, have been removed from their positions following its conclusion. DenDi85 has also been removed from the position of entry inspector due to the temporary unnecessity of this role.

@@ -7,6 +7,8 @@ tags: ["Sanctions", "Cheating", "Grata System"]
 series: ["Bans from Satellites"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2021-11-report-on-the-acceptance-of-bans-from-satellites/"
 ---
 
 On August 19, 2021, a plan was formulated to collect ban lists from various organizers and servers to create a massive Alium ban list, which would serve as a barrier against severe violations that may arise in the community, such as cheating.

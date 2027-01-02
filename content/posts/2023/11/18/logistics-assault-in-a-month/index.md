@@ -6,6 +6,9 @@ categories: ["Community Corner"]
 tags: ["Maps", "Half-Life", "Divisions", "Project Work"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2023-16-logistics-assault-in-a-month/"
+  - "/posts/logistics-assault-in-a-month/"
 ---
 
 I want to draw your attention to the work being done to develop the game mode Half-Life: Deathmatch—specifically, the creation of a unique map that supports gameplay against bots. The Staryy Steam team, consisting of three developers, made significant efforts to bring this experimental concept to life within a month, focusing on battles against bots.

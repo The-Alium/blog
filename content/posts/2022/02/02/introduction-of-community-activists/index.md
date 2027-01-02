@@ -7,6 +7,8 @@ tags: ["Community Structure", "Discord"]
 series: ["Community Activists"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2022-4-introduction-of-community-activists/"
 ---
 
 In anticipation of the next renaming of active, permanent, loyal, and trusted participants on the Discord server, it was decided to formally establish the status of such participants in the group discussions, and they have now been designated as "activists."

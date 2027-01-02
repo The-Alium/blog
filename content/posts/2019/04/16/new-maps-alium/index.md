@@ -7,6 +7,8 @@ tags: ["Maps", "Gamemodes", "Trouble in Terrorist Town", "Zombie Plague", "Count
 series: ["Community Server"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2019-1-new-maps--alium++/"
 ---
 
 Currently, we are considering the possibility of adding more maps to the server. If you would like to express your opinion on expanding the content on the server, support it, or oppose it, please join us on our server!

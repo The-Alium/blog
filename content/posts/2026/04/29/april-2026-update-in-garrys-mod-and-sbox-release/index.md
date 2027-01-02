@@ -7,6 +7,8 @@ tags: ["s&box", "Facepunch", "Garry Newman", "Source Engine"]
 series: ["Garry's Mod Updates"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2026-3-april-2026-update-in-garrys-mod-and-sbox-release/"
 ---
 
 The game developed by Facepunch, positioned as the spiritual successor to Garry's Mod under the name s&box, officially released on April 28 in accordance with its development timeline. Before the official release, many players who had access to early builds lost the ability to play and were required to purchase the game at full price.

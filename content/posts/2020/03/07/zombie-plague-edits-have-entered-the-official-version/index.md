@@ -6,6 +6,8 @@ categories: ["Community Corner"]
 tags: ["Zombie Plague", "Gamemodes", "Localization", "Steam Workshop"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2020-2-zombie-plague-edits-have-entered-the-official-version/"
 ---
 
 Finally, after several months of development in collaboration with The Fire Fuchs, balance edits, translations into Ukrainian and Russian, various features, and bug fixes have made their way into the official Steam Workshop version of Zombie Plague.

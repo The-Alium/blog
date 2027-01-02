@@ -6,6 +6,9 @@ categories: ["GMod News"]
 tags: ["Gamemodes", "Grata System", "GmodStore"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2024-5-release-of-jailbreak-unknowns-cut/"
+  - "/posts/release-of-jailbreak-unknowns-cut/"
 ---
 
 For several months, The Alium Community has been assisting the Persona Grata, Unknown Developer, with the development and testing of a game mode that has now been released in the workshop under the title JailBreak: Unknown's Cut. Today, we can announce that the game mode is complete, marking its official release in the Steam Workshop.

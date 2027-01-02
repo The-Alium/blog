@@ -6,6 +6,8 @@ categories: ["Community Corner"]
 tags: ["Community Structure", "Tournaments", "Lakur Court", "Moderation", "Discord"]
 authors:
   - "erick-maksimets"
+aliases:
+  - "/posts/2021-2-cancellation-of-several-concepts-in-the-community/"
 ---
 
 As a result of several days of discussions, the current moderators of The Alium have decided to discontinue support for the Loyalty System.
